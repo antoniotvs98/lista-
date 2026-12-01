@@ -1,4 +1,70 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="PortoCanal.pt" tvg-logo="https://i.imgur.com/wsyvP2H.png" group-title="Portugal",Porto Canal Ⓢ
+https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FvlcU3z.png" group-title="Portugal",ADtv Ⓢ
+https://playout172.livextend.cloud/liveiframe/_definst_/ngrp:liveartvabr_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="CNNPortugal.pt" tvg-logo="https://i.imgur.com/NYH39xs.png" group-title="Portugal",CNN Portugal
+https://github.com/LITUATUI/M3UPT/raw/main/M3U/CNN_Portugal.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/AssimePortugal.pt.png" group-title="Portugal",Assim é Portugal
+https://video04.logicahost.com.br/assimeportugal/assimeportugal/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-id="COMBrasil.br" tvg-logo="https://i.imgur.com/c8ztQnF.png" group-title="Portugal",COM Brasil
+https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8
+#EXTINF:-1 tvg-id="RecordNews.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/46/Record_News_logo_2023.svg" group-title="Portugal",Record News
+https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
+#EXTINF:-1 tvg-id="RedeBrasil.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/Marca_rede_brasil_rgb-color.png" group-title="Portugal",Rede Brasil
+https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCamara.br" tvg-logo="https://i.imgur.com/UpV2PRk.png" group-title="Portugal",TV Câmara
+https://stream3.camara.gov.br/tv1/manifest.m3u8
+#EXTINF:-1 tvg-id="TVERS.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Logotipo_da_TVE_RS.png" group-title="Portugal",TVE RS
+http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCultura.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/82/Cultura_logo_2013.svg" group-title="Portugal",TV Cultura
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sport-tv-mais-pt.png" group-title="Portugal | Desporto VIP",SPORT TV +
+http://31.43.191.125:8080/restream/restream/99483
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sporttv2.png" group-title="Portugal | Desporto VIP",SPORT TV 2
+http://31.43.191.125:8080/restream/restream/99485
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sporttv3.png" group-title="Portugal | Desporto VIP",SPORT TV 3
+http://31.43.191.125:8080/restream/restream/99486
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sporttv4.png" group-title="Portugal | Desporto VIP",SPORT TV 4
+http://31.43.191.125:8080/restream/restream/99487
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sporttv5.png" group-title="Portugal | Desporto VIP",SPORT TV 5
+http://31.43.191.125:8080/restream/restream/99488
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sporttv6.png" group-title="Portugal | Desporto VIP",SPORT TV 6
+http://31.43.191.125:8080/restream/restream/99489
+#EXTINF:-1 group-title="Portugal | Desporto VIP",SPORTING TV
+http://31.43.191.125:8080/restream/restream/99490
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/abolatv.png" group-title="Portugal | Desporto VIP",A BOLA TV
+http://31.43.191.125:8080/restream/restream/99491
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/btv.png" group-title="Portugal | Desporto VIP",BTV
+http://31.43.191.125:8080/restream/restream/99492
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/fueltv.png" group-title="Portugal | Desporto VIP",FUEL TV
+http://31.43.191.125:8080/restream/restream/99493
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/elevensport1.png" group-title="Portugal | Desporto VIP",ELEVEN SPORT 1
+http://31.43.191.125:8080/restream/restream/99475
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/elevensport2.png" group-title="Portugal | Desporto VIP",ELEVEN SPORT 2
+http://31.43.191.125:8080/restream/restream/99476
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/elevensport3.png" group-title="Portugal | Desporto VIP",ELEVEN SPORT 3
+http://31.43.191.125:8080/restream/restream/99477
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/elevensport4.png" group-title="Portugal | Desporto VIP",ELEVEN SPORT 4
+http://31.43.191.125:8080/restream/restream/99478
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/Eleven_Sports_5.png" group-title="Portugal | Desporto VIP",ELEVEN SPORT 5
+http://31.43.191.125:8080/restream/restream/99479
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/elevensports6vip.png" group-title="Portugal | Desporto VIP",ELEVEN SPORT 6
+http://31.43.191.125:8080/restream/restream/99480
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/eurosport-1.png" group-title="Portugal | Desporto VIP",EUROSPORT 1
+http://31.43.191.125:8080/restream/restream/99481
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/eurosport-2.png" group-title="Portugal | Desporto VIP",EUROSPORT 2
+http://31.43.191.125:8080/restream/restream/99482
+#EXTINF:-1 tvg-id="Eurosport1.fr@Portugal" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Portugal | Desporto VIP",Eurosport 1 Portugal (alt)
+http://185.228.163.146:8000/play/a03z/index.m3u8
+#EXTINF:-1 tvg-id="Eurosport2.fr@Portugal" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Portugal | Desporto VIP",Eurosport 2 Portugal (alt)
+http://185.228.163.146:8000/play/a048/index.m3u8
+#EXTINF:-1 tvg-id="ACISportTV.it@SD" tvg-logo="https://i.imgur.com/U8cHMOt.png" group-title="Desporto",ACI Sport TV SD (1080p)
+https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
+#EXTINF:-1 tvg-id="AS3SportTV.ve@SD" tvg-logo="https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg" group-title="Desporto",AS3 Sport TV (1080p)
+https://streamtv.as3sport.online:3394/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="FIFAPlus.uk@Portuguese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Desporto",FIFA+ Portuguese (720p)
+https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="5f120e94a5714d00074576a1" tvg-logo="https://images.pluto.tv/channels/5f120e94a5714d00074576a1/colorLogoPNG_1785430162956.png" group-title="",Pluto TV Cine Sucessos
 https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8
 #EXTINF:-1 tvg-id="5f120f41b7d403000783a6d6" tvg-logo="https://images.pluto.tv/channels/5f120f41b7d403000783a6d6/colorLogoPNG.png" group-title="",Pluto TV Filmes Ação
