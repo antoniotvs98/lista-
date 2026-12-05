@@ -1,799 +1,1166 @@
 #EXTM3U
-
-#############################################
-# PORTUGAL (Todos os canais PT num só grupo)
-#############################################
-#EXTINF:-1 tvg-logo="https://i.imgur.com/FvlcU3z.png" group-title="Portugal",ADtv
+#EXTINF:-1 tvg-logo="https://i.imgur.com/FvlcU3z.png" group-title="01 • PORTUGAL",ADtv
 https://playout172.livextend.cloud/liveiframe/_definst_/ngrp:liveartvabr_abr/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/AssimePortugal.pt.png" group-title="Portugal",Assim é Portugal
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/AssimePortugal.pt.png" group-title="01 • PORTUGAL",Assim é Portugal
 https://video04.logicahost.com.br/assimeportugal/assimeportugal/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ARTV.pt.png" group-title="Portugal",ARTV
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ARTV.pt.png" group-title="01 • PORTUGAL",ARTV
 https://playout175.livextend.cloud/livenlin4/_definst_/2liveartvpub2/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://i.ibb.co/HGfTJwt/ADBTV.jpg" group-title="Portugal",ADB TV (1080p)
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/HGfTJwt/ADBTV.jpg" group-title="01 • PORTUGAL",ADB TV (1080p)
 https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-id="CNNPortugal.pt" tvg-logo="https://i.imgur.com/NYH39xs.png" group-title="Portugal",CNN Portugal
+
+#EXTINF:-1 tvg-id="CNNPortugal.pt" tvg-logo="https://i.imgur.com/NYH39xs.png" group-title="01 • PORTUGAL",CNN Portugal
 https://github.com/LITUATUI/M3UPT/raw/main/M3U/CNN_Portugal.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-id="SICNoticias.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SICNoticias.pt.png" group-title="Portugal",SIC Notícias
+
+#EXTINF:-1 tvg-id="SICNoticias.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SICNoticias.pt.png" group-title="01 • PORTUGAL",SIC Notícias
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-referrer=https://sicnoticias.pt/
 https://sicnot.live.impresa.pt/sicnot.m3u8
-#EXTINF:-1 tvg-id="EuronewsPortuguese.fr" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/EuronewsPortuguese.fr.png" group-title="Portugal",Euronews PT
+
+#EXTINF:-1 tvg-id="EuronewsPortuguese.fr" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/EuronewsPortuguese.fr.png" group-title="01 • PORTUGAL",Euronews PT
 https://6e52fb8b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/playlist.m3u8
-#EXTINF:-1 tvg-id="RTPMemoria.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTPMemoria.pt.png" group-title="Portugal",RTP Memória
+
+#EXTINF:-1 tvg-id="RTPMemoria.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTPMemoria.pt.png" group-title="01 • PORTUGAL",RTP Memória
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-referrer=https://www.rtp.pt/play/direto/rtpmemoria
 https://streaming-live.rtp.pt/liverepeater/rtpmem.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="RTPAcores.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTPAcores.pt.png" group-title="Portugal",RTP Açores
+
+#EXTINF:-1 tvg-id="RTPAcores.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTPAcores.pt.png" group-title="01 • PORTUGAL",RTP Açores
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-referrer=https://www.rtp.pt/play/direto/rtpacores
 https://streaming-live.rtp.pt/liverepeater/rtpacoresHD.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="RTPMadeira.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTPMadeira.pt.png" group-title="Portugal",RTP Madeira
+
+#EXTINF:-1 tvg-id="RTPMadeira.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTPMadeira.pt.png" group-title="01 • PORTUGAL",RTP Madeira
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-referrer=https://www.rtp.pt/play/direto/rtmadeira
 https://streaming-live.rtp.pt/liverepeater/rtpmadeira.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="RTPAfrica.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTPAfrica.pt.png" group-title="Portugal",RTP África
+
+#EXTINF:-1 tvg-id="RTPAfrica.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTPAfrica.pt.png" group-title="01 • PORTUGAL",RTP África
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-referrer=https://www.rtp.pt/play/direto/rtpafrica
 https://streaming-live.rtp.pt/liverepeater/rtpafrica.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="SICReplay.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SICReplay.pt.png" group-title="Portugal",SIC Replay
+
+#EXTINF:-1 tvg-id="SICReplay.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SICReplay.pt.png" group-title="01 • PORTUGAL",SIC Replay
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-referrer=https://opto.sic.pt/
 https://production-fast-sic.content.okast.tv/fa2e8c4385712f9a7dce4ff2dcebac2e/channels/d9070446-8448-455e-8075-773b1ba12562/bec73a74-9427-4443-9829-dc5aba354a07/index.m3u8
-#EXTINF:-1 tvg-id="SICAltaDefinicao.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SICAltaDefinicao.pt.png" group-title="Portugal",SIC Alta Definição
+
+#EXTINF:-1 tvg-id="SICAltaDefinicao.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SICAltaDefinicao.pt.png" group-title="01 • PORTUGAL",SIC Alta Definição
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0"
 #EXTVLCOPT:http-referrer=https://opto.sic.pt/
 https://production-fast-sic.content.okast.tv/fa2e8c4385712f9aa54bbe52b1bd9b6b/channels/d9070446-8448-455e-8075-773b1ba12562/cf37a93d-f1fe-472f-b03a-13b53377746b/index.m3u8
-#EXTINF:-1 tvg-id="Canal11.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Canal11.pt.png" group-title="Portugal",Canal 11 Internacional
+
+#EXTINF:-1 tvg-id="Canal11.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Canal11.pt.png" group-title="01 • PORTUGAL",Canal 11 Internacional
 https://dy4isoelz3s0x.cloudfront.net/0_hd.m3u8
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/pt/V_TVI.png" group-title="Portugal",V+ TVI
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/pt/V_TVI.png" group-title="01 • PORTUGAL",V+ TVI
 http://31.43.191.125:8080/restream/restream/102
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/tvi_reality.png" group-title="Portugal",TVI Reality Camara 1
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/tvi_reality.png" group-title="01 • PORTUGAL",TVI Reality Camara 1
 http://31.43.191.125:8080/restream/restream/108
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/tvi_reality.png" group-title="Portugal",TVI Reality Camara 2
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/tvi_reality.png" group-title="01 • PORTUGAL",TVI Reality Camara 2
 http://31.43.191.125:8080/restream/restream/109
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/tvi_reality.png" group-title="Portugal",TVI Reality Camara 3
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/tvi_reality.png" group-title="01 • PORTUGAL",TVI Reality Camara 3
 http://31.43.191.125:8080/restream/restream/110
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/vh1.png" group-title="Portugal",VH1
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/vh1.png" group-title="01 • PORTUGAL",VH1
 http://31.43.191.125:8080/restream/restream/104
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/zapviva.png" group-title="Portugal",Zap Viva
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/zapviva.png" group-title="01 • PORTUGAL",Zap Viva
 http://31.43.191.125:8080/restream/restream/105
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/artv.png" group-title="Portugal",Artv
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/artv.png" group-title="01 • PORTUGAL",Artv
 http://31.43.191.125:8080/restream/restream/99495
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/cmtv.png" group-title="Portugal",CMTV
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/cmtv.png" group-title="01 • PORTUGAL",CMTV
 http://31.43.191.125:8080/restream/restream/99496
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/recordtv.png" group-title="Portugal",TV Record
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/recordtv.png" group-title="01 • PORTUGAL",TV Record
 http://31.43.191.125:8080/restream/restream/99497
-#EXTINF:-1 group-title="Portugal",RTP Madeira (VIP)
+
+#EXTINF:-1 group-title="01 • PORTUGAL",RTP Madeira (VIP)
 http://31.43.191.125:8080/restream/restream/99499
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/rtp1.png" group-title="Portugal",RTP 1
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/rtp1.png" group-title="01 • PORTUGAL",RTP 1
 http://31.43.191.125:8080/restream/restream/99500
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/rtp3.png" group-title="Portugal",RTP 3
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/rtp3.png" group-title="01 • PORTUGAL",RTP 3
 http://31.43.191.125:8080/restream/restream/99502
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/tvi.png" group-title="Portugal",TVI
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/tvi.png" group-title="01 • PORTUGAL",TVI
 http://31.43.191.125:8080/restream/restream/99503
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/tvireality.png" group-title="Portugal",TVI Reality
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/tvireality.png" group-title="01 • PORTUGAL",TVI Reality
 http://31.43.191.125:8080/restream/restream/99505
-#EXTINF:-1 group-title="Portugal",CNBC Europe
+
+#EXTINF:-1 group-title="01 • PORTUGAL",CNBC Europe
 http://31.43.191.125:8080/restream/restream/99507
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/globo.png" group-title="Portugal",Globo
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/globo.png" group-title="01 • PORTUGAL",Globo
 http://31.43.191.125:8080/restream/restream/99508
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/axn.png" group-title="Portugal",AXN
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/axn.png" group-title="01 • PORTUGAL",AXN
 http://31.43.191.125:8080/restream/restream/99510
-#EXTINF:-1 tvg-logo="https://i.imgur.com/tJQckal.png" group-title="Portugal",AXN Movies (Portugal) (720p)
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tJQckal.png" group-title="01 • PORTUGAL",AXN Movies (Portugal) (720p)
 http://50.7.120.34:8080/AXN_BLACK/index.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/axnmovies.png" group-title="Portugal",AXN Movies (VIP)
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/axnmovies.png" group-title="01 • PORTUGAL",AXN Movies (VIP)
 http://31.43.191.125:8080/restream/restream/99511
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/axnwhite.png" group-title="Portugal",AXN White
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/axnwhite.png" group-title="01 • PORTUGAL",AXN White
 http://31.43.191.125:8080/restream/restream/99512
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/TVCine-ACTION.png" group-title="Portugal",TV Cine Action
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/TVCine-ACTION.png" group-title="01 • PORTUGAL",TV Cine Action
 http://31.43.191.125:8080/restream/restream/99513
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/TVCine-EDITION.png" group-title="Portugal",TV Cine Edition
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/TVCine-EDITION.png" group-title="01 • PORTUGAL",TV Cine Edition
 http://31.43.191.125:8080/restream/restream/99514
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/TVCine-Emotion.png" group-title="Portugal",TV Cine Emotion
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/TVCine-Emotion.png" group-title="01 • PORTUGAL",TV Cine Emotion
 http://31.43.191.125:8080/restream/restream/99515
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/TVCine-TOP.png" group-title="Portugal",TV Cine Top
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/TVCine-TOP.png" group-title="01 • PORTUGAL",TV Cine Top
 http://31.43.191.125:8080/restream/restream/99516
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/fox.png" group-title="Portugal",FOX
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/fox.png" group-title="01 • PORTUGAL",FOX
 http://31.43.191.125:8080/restream/restream/99517
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/foxcrime.png" group-title="Portugal",FOX Crime
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/foxcrime.png" group-title="01 • PORTUGAL",FOX Crime
 http://31.43.191.125:8080/restream/restream/99518
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/foxlife.png" group-title="Portugal",FOX Life
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/foxlife.png" group-title="01 • PORTUGAL",FOX Life
 http://31.43.191.125:8080/restream/restream/99519
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/foxmovies.png" group-title="Portugal",FOX Movies
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/foxmovies.png" group-title="01 • PORTUGAL",FOX Movies
 http://31.43.191.125:8080/restream/restream/99520
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/foxcomedy.png" group-title="Portugal",FOX Comedy
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/foxcomedy.png" group-title="01 • PORTUGAL",FOX Comedy
 http://31.43.191.125:8080/restream/restream/99521
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/hollywood.png" group-title="Portugal",Hollywood
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/hollywood.png" group-title="01 • PORTUGAL",Hollywood
 http://31.43.191.125:8080/restream/restream/99522
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/24kitchen.png" group-title="Portugal",24 Kitchen
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/24kitchen.png" group-title="01 • PORTUGAL",24 Kitchen
 http://31.43.191.125:8080/restream/restream/99523
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal//canalq.png" group-title="Portugal",Canal Q
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal//canalq.png" group-title="01 • PORTUGAL",Canal Q
 http://31.43.191.125:8080/restream/restream/99524
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/entertainment.png" group-title="Portugal",E! Entertainment
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/entertainment.png" group-title="01 • PORTUGAL",E! Entertainment
 http://31.43.191.125:8080/restream/restream/99525
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/kuriakostv.png" group-title="Portugal",Kuriakos TV
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/kuriakostv.png" group-title="01 • PORTUGAL",Kuriakos TV
 http://31.43.191.125:8080/restream/restream/99526
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/siccaras.png" group-title="Portugal",SIC Caras
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/siccaras.png" group-title="01 • PORTUGAL",SIC Caras
 http://31.43.191.125:8080/restream/restream/99527
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sick.png" group-title="Portugal",SIC K
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sick.png" group-title="01 • PORTUGAL",SIC K
 http://31.43.191.125:8080/restream/restream/99528
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sicmulher.png" group-title="Portugal",SIC Mulher
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sicmulher.png" group-title="01 • PORTUGAL",SIC Mulher
 http://31.43.191.125:8080/restream/restream/99529
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sicnoticias.png" group-title="Portugal",SIC Notícias (VIP)
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sicnoticias.png" group-title="01 • PORTUGAL",SIC Notícias (VIP)
 http://31.43.191.125:8080/restream/restream/99530
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/syfy.png" group-title="Portugal",Syfy
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/syfy.png" group-title="01 • PORTUGAL",Syfy
 http://31.43.191.125:8080/restream/restream/99532
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/tlc.png" group-title="Portugal",TLC
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/tlc.png" group-title="01 • PORTUGAL",TLC
 http://31.43.191.125:8080/restream/restream/99533
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/amc.png" group-title="Portugal",AMC
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/amc.png" group-title="01 • PORTUGAL",AMC
 http://31.43.191.125:8080/restream/restream/99534
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/amc.png" group-title="Portugal",AMC Break
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/amc.png" group-title="01 • PORTUGAL",AMC Break
 http://31.43.191.125:8080/restream/restream/99535
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/amc.png" group-title="Portugal",AMC Crime
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/amc.png" group-title="01 • PORTUGAL",AMC Crime
 http://31.43.191.125:8080/restream/restream/99536
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/ID.png" group-title="Portugal",Investigation Discovery
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/ID.png" group-title="01 • PORTUGAL",Investigation Discovery
 http://31.43.191.125:8080/restream/restream/99537
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/discoverychannel.png" group-title="Portugal",Discovery Channel
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/discoverychannel.png" group-title="01 • PORTUGAL",Discovery Channel
 http://31.43.191.125:8080/restream/restream/99538
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/historia.png" group-title="Portugal",História
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/historia.png" group-title="01 • PORTUGAL",História
 http://31.43.191.125:8080/restream/restream/99539
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/natgeowild.png" group-title="Portugal",Nat Geo Wild
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/natgeowild.png" group-title="01 • PORTUGAL",Nat Geo Wild
 http://31.43.191.125:8080/restream/restream/99540
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/natgeo.png" group-title="Portugal",Nat Geo
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/natgeo.png" group-title="01 • PORTUGAL",Nat Geo
 http://31.43.191.125:8080/restream/restream/99541
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/odisseia.png" group-title="Portugal",Odisseia
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/odisseia.png" group-title="01 • PORTUGAL",Odisseia
 http://31.43.191.125:8080/restream/restream/99542
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/canal11.png" group-title="Portugal",Canal 11
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/canal11.png" group-title="01 • PORTUGAL",Canal 11
 http://31.43.191.125:8080/restream/restream/99543
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/cartoonnetwork.png" group-title="Portugal",Cartoon Network
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/cartoonnetwork.png" group-title="01 • PORTUGAL",Cartoon Network
 http://31.43.191.125:8080/restream/restream/99544
-#EXTINF:-1 group-title="Portugal",Cartoonito
+
+#EXTINF:-1 group-title="01 • PORTUGAL",Cartoonito
 http://31.43.191.125:8080/restream/restream/99545
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/babytv.png" group-title="Portugal",Baby TV
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/babytv.png" group-title="01 • PORTUGAL",Baby TV
 http://31.43.191.125:8080/restream/restream/99546
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/biggs.png" group-title="Portugal",Biggs
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/biggs.png" group-title="01 • PORTUGAL",Biggs
 http://31.43.191.125:8080/restream/restream/99547
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/disneychannel.png" group-title="Portugal",Disney Channel
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/disneychannel.png" group-title="01 • PORTUGAL",Disney Channel
 http://31.43.191.125:8080/restream/restream/99548
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/disneyjunior.png" group-title="Portugal",Disney Júnior
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/disneyjunior.png" group-title="01 • PORTUGAL",Disney Júnior
 http://31.43.191.125:8080/restream/restream/99549
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/nickelodeon.png" group-title="Portugal",Nickelodeon
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/nickelodeon.png" group-title="01 • PORTUGAL",Nickelodeon
 http://31.43.191.125:8080/restream/restream/99550
-#EXTINF:-1 group-title="Portugal",Panda Kids
+
+#EXTINF:-1 group-title="01 • PORTUGAL",Panda Kids
 http://31.43.191.125:8080/restream/restream/99551
-#EXTINF:-1 group-title="Portugal",Canal Panda
+
+#EXTINF:-1 group-title="01 • PORTUGAL",Canal Panda
 http://31.43.191.125:8080/restream/restream/99553
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/mcmtop.png" group-title="Portugal",MCM Top
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/mcmtop.png" group-title="01 • PORTUGAL",MCM Top
 http://31.43.191.125:8080/restream/restream/99555
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal//mtvportugal.jpg" group-title="Portugal",MTV Portugal
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal//mtvportugal.jpg" group-title="01 • PORTUGAL",MTV Portugal
 http://31.43.191.125:8080/restream/restream/99557
-#EXTINF:-1 group-title="Portugal",Trace Toca
+
+#EXTINF:-1 group-title="01 • PORTUGAL",Trace Toca
 http://31.43.191.125:8080/restream/restream/99558
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/cinemundo.png" group-title="Portugal",Cine Mundo
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/cinemundo.png" group-title="01 • PORTUGAL",Cine Mundo
 http://31.43.191.125:8080/restream/restream/99561
-#EXTINF:-1 group-title="Portugal",CNN
+
+#EXTINF:-1 group-title="01 • PORTUGAL",CNN
 http://31.43.191.125:8080/restream/restream/99563
-#EXTINF:-1 group-title="Portugal",CNN Portugal (VIP)
+
+#EXTINF:-1 group-title="01 • PORTUGAL",CNN Portugal (VIP)
 http://31.43.191.125:8080/restream/restream/99564
-#EXTINF:-1 group-title="Portugal",TVE 24H
+
+#EXTINF:-1 group-title="01 • PORTUGAL",TVE 24H
 http://31.43.191.125:8080/restream/restream/99565
-#EXTINF:-1 group-title="Portugal",TVE Internacional
+
+#EXTINF:-1 group-title="01 • PORTUGAL",TVE Internacional
 http://31.43.191.125:8080/restream/restream/99566
-#EXTINF:-1 group-title="Portugal",TV Galicia
+
+#EXTINF:-1 group-title="01 • PORTUGAL",TV Galicia
 http://31.43.191.125:8080/restream/restream/99570
-#EXTINF:-1 group-title="Portugal",Canção Nova
+
+#EXTINF:-1 group-title="01 • PORTUGAL",Canção Nova
 http://31.43.191.125:8080/restream/restream/99571
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sic.png" group-title="Portugal",SIC
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sic.png" group-title="01 • PORTUGAL",SIC
 http://31.43.191.125:8080/restream/restream/99573
-#EXTINF:-1 group-title="Portugal",Mezzo
+
+#EXTINF:-1 group-title="01 • PORTUGAL",Mezzo
 http://31.43.191.125:8080/restream/restream/99574
-#EXTINF:-1 group-title="Portugal",S+
+
+#EXTINF:-1 group-title="01 • PORTUGAL",S+
 http://31.43.191.125:8080/restream/restream/99577
-#EXTINF:-1 group-title="Portugal",Globo Now
+
+#EXTINF:-1 group-title="01 • PORTUGAL",Globo Now
 http://31.43.191.125:8080/restream/restream/129328
-#EXTINF:-1 group-title="Portugal",TCV Internacional
+
+#EXTINF:-1 group-title="01 • PORTUGAL",TCV Internacional
 http://31.43.191.125:8080/restream/restream/129332
-#EXTINF:-1 group-title="Portugal",Euronews (VIP)
+
+#EXTINF:-1 group-title="01 • PORTUGAL",Euronews (VIP)
 http://31.43.191.125:8080/restream/restream/129342
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/portocanal.png" group-title="Portugal",Porto Canal
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/portocanal.png" group-title="01 • PORTUGAL",Porto Canal
 http://31.43.191.125:8080/restream/restream/144845
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/pt/NEWS_NOW.png" group-title="Portugal",News Now
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/pt/NEWS_NOW.png" group-title="01 • PORTUGAL",News Now
 http://31.43.191.125:8080/restream/restream/154442
 
-#############################################
-# DESPORTO VIP PORTUGAL (Só PT)
-#############################################
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sport-tv-mais-pt.png" group-title="Desporto VIP Portugal",Sport TV +
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sport-tv-mais-pt.png" group-title="02 • DESPORTO PORTUGAL",Sport TV +
 http://31.43.191.125:8080/restream/restream/99483
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sporttv1.png" group-title="Desporto VIP Portugal",Sport TV 1
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sporttv1.png" group-title="02 • DESPORTO PORTUGAL",Sport TV 1
 http://31.43.191.125:8080/restream/restream/99484
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sporttv2.png" group-title="Desporto VIP Portugal",Sport TV 2
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sporttv2.png" group-title="02 • DESPORTO PORTUGAL",Sport TV 2
 http://31.43.191.125:8080/restream/restream/99485
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sporttv3.png" group-title="Desporto VIP Portugal",Sport TV 3
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sporttv3.png" group-title="02 • DESPORTO PORTUGAL",Sport TV 3
 http://31.43.191.125:8080/restream/restream/99486
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sporttv4.png" group-title="Desporto VIP Portugal",Sport TV 4
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sporttv4.png" group-title="02 • DESPORTO PORTUGAL",Sport TV 4
 http://31.43.191.125:8080/restream/restream/99487
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sporttv5.png" group-title="Desporto VIP Portugal",Sport TV 5
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sporttv5.png" group-title="02 • DESPORTO PORTUGAL",Sport TV 5
 http://31.43.191.125:8080/restream/restream/99488
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sporttv6.png" group-title="Desporto VIP Portugal",Sport TV 6
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/sporttv6.png" group-title="02 • DESPORTO PORTUGAL",Sport TV 6
 http://31.43.191.125:8080/restream/restream/99489
-#EXTINF:-1 group-title="Desporto VIP Portugal",Sport TV 7
+
+#EXTINF:-1 group-title="02 • DESPORTO PORTUGAL",Sport TV 7
 http://31.43.191.125:8080/restream/restream/129327
-#EXTINF:-1 group-title="Desporto VIP Portugal",Sporting TV
+
+#EXTINF:-1 group-title="02 • DESPORTO PORTUGAL",Sporting TV
 http://31.43.191.125:8080/restream/restream/99490
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/btv.png" group-title="Desporto VIP Portugal",BTV
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/btv.png" group-title="02 • DESPORTO PORTUGAL",BTV
 http://31.43.191.125:8080/restream/restream/99492
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/fueltv.png" group-title="Desporto VIP Portugal",Fuel TV
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/fueltv.png" group-title="02 • DESPORTO PORTUGAL",Fuel TV
 http://31.43.191.125:8080/restream/restream/99493
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/elevensport1.png" group-title="Desporto VIP Portugal",Eleven Sport 1
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/elevensport1.png" group-title="02 • DESPORTO PORTUGAL",Eleven Sport 1
 http://31.43.191.125:8080/restream/restream/99475
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/elevensport2.png" group-title="Desporto VIP Portugal",Eleven Sport 2
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/elevensport2.png" group-title="02 • DESPORTO PORTUGAL",Eleven Sport 2
 http://31.43.191.125:8080/restream/restream/99476
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/elevensport3.png" group-title="Desporto VIP Portugal",Eleven Sport 3
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/elevensport3.png" group-title="02 • DESPORTO PORTUGAL",Eleven Sport 3
 http://31.43.191.125:8080/restream/restream/99477
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/elevensport4.png" group-title="Desporto VIP Portugal",Eleven Sport 4
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/elevensport4.png" group-title="02 • DESPORTO PORTUGAL",Eleven Sport 4
 http://31.43.191.125:8080/restream/restream/99478
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/Eleven_Sports_5.png" group-title="Desporto VIP Portugal",Eleven Sport 5
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/Eleven_Sports_5.png" group-title="02 • DESPORTO PORTUGAL",Eleven Sport 5
 http://31.43.191.125:8080/restream/restream/99479
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/elevensports6vip.png" group-title="Desporto VIP Portugal",Eleven Sport 6
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/elevensports6vip.png" group-title="02 • DESPORTO PORTUGAL",Eleven Sport 6
 http://31.43.191.125:8080/restream/restream/99480
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/eurosport-1.png" group-title="Desporto VIP Portugal",Eurosport 1
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/eurosport-1.png" group-title="02 • DESPORTO PORTUGAL",Eurosport 1
 http://31.43.191.125:8080/restream/restream/99481
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/eurosport-2.png" group-title="Desporto VIP Portugal",Eurosport 2
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/eurosport-2.png" group-title="02 • DESPORTO PORTUGAL",Eurosport 2
 http://31.43.191.125:8080/restream/restream/99482
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/abolatv.png" group-title="Desporto VIP Portugal",A Bola TV
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/portugal/abolatv.png" group-title="02 • DESPORTO PORTUGAL",A Bola TV
 http://31.43.191.125:8080/restream/restream/99491
-#EXTINF:-1 tvg-id="Eurosport1.fr@Portugal" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Desporto VIP Portugal",Eurosport 1 Portugal (Alt)
+
+#EXTINF:-1 tvg-id="Eurosport1.fr@Portugal" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="02 • DESPORTO PORTUGAL",Eurosport 1 Portugal (Alt)
 http://185.228.163.146:8000/play/a03z/index.m3u8
-#EXTINF:-1 tvg-id="Eurosport2.fr@Portugal" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Desporto VIP Portugal",Eurosport 2 Portugal (Alt)
+
+#EXTINF:-1 tvg-id="Eurosport2.fr@Portugal" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="02 • DESPORTO PORTUGAL",Eurosport 2 Portugal (Alt)
 http://185.228.163.146:8000/play/a048/index.m3u8
 
-#############################################
-# DESPORTO INTERNACIONAL
-#############################################
-#EXTINF:-1 tvg-id="ACISportTV.it@SD" tvg-logo="https://i.imgur.com/U8cHMOt.png" group-title="Desporto Internacional",ACI Sport TV
+#EXTINF:-1 tvg-id="ACISportTV.it@SD" tvg-logo="https://i.imgur.com/U8cHMOt.png" group-title="03 • DESPORTO INTERNACIONAL",ACI Sport TV
 https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
-#EXTINF:-1 tvg-id="AS3SportTV.ve@SD" tvg-logo="https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg" group-title="Desporto Internacional",AS3 Sport TV
+
+#EXTINF:-1 tvg-id="AS3SportTV.ve@SD" tvg-logo="https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg" group-title="03 • DESPORTO INTERNACIONAL",AS3 Sport TV
 https://streamtv.as3sport.online:3394/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="FIFAPlus.uk@Portuguese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Desporto Internacional",FIFA+ Portuguese
+
+#EXTINF:-1 tvg-id="FIFAPlus.uk@Portuguese" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="03 • DESPORTO INTERNACIONAL",FIFA+ Portuguese
 https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/Logos/Sports/Real_Madrid_TV.png" group-title="Desporto Internacional",Real Madrid TV
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/Logos/Sports/Real_Madrid_TV.png" group-title="03 • DESPORTO INTERNACIONAL",Real Madrid TV
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
-#EXTINF:-1 tvg-id="RedBullPadel.global" tvg-logo="https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/Logos/Sports/Red_Bull_TV.png" group-title="Desporto Internacional",Red Bull TV: Padel
+
+#EXTINF:-1 tvg-id="RedBullPadel.global" tvg-logo="https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/Logos/Sports/Red_Bull_TV.png" group-title="03 • DESPORTO INTERNACIONAL",Red Bull TV: Padel
 https://play.redbull.com/main/v1/rbtv/en/id/personal_computer/http/rrn:content:video-channels:e0e6dee0-8c39-4de1-9488-72828468efe0.m3u8?device_group=group_5
-#EXTINF:-1 tvg-id="RedBullBike.global" tvg-logo="https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/Logos/Sports/Red_Bull_TV.png" group-title="Desporto Internacional",Red Bull TV: Bike
+
+#EXTINF:-1 tvg-id="RedBullBike.global" tvg-logo="https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/Logos/Sports/Red_Bull_TV.png" group-title="03 • DESPORTO INTERNACIONAL",Red Bull TV: Bike
 https://play.redbull.com/main/v1/rbtv/en/id/personal_computer/http/rrn:content:video-channels:ee30c528-32b1-4604-8976-e3bcee4ae7f0.m3u8?device_group=group_5
-#EXTINF:-1 group-title="Desporto Internacional",BAND SPORTS
+
+#EXTINF:-1 group-title="03 • DESPORTO INTERNACIONAL",BAND SPORTS
 https://cdn-5.nxplay.com.br/BAND_SPORTS/tracks-v2a1/mono.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://image.xumo.com/v1/channels/channel/99991785/600x600.webp?type=color_onBlack" group-title="Desporto Internacional",Bein Sport Xtra
+
+#EXTINF:-1 tvg-logo="https://image.xumo.com/v1/channels/channel/99991785/600x600.webp?type=color_onBlack" group-title="03 • DESPORTO INTERNACIONAL",Bein Sport Xtra
 https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8?checkedby:iptvcat.net
 
-#############################################
-# BRASIL (Todos os canais BR num só grupo)
-#############################################
-#EXTINF:-1 tvg-id="SBT NACIONAL.br@SD" tvg-logo="https://logodownload.org/wp-content/uploads/2013/12/sbt-logo.png" group-title="Brasil",SBT Nacional
+#EXTINF:-1 tvg-id="SBT NACIONAL.br@SD" tvg-logo="https://logodownload.org/wp-content/uploads/2013/12/sbt-logo.png" group-title="04 • BRASIL",SBT Nacional
 https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
-#EXTINF:-1 tvg-id="RecordTV.br@SD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/record-br.png?raw=true" group-title="Brasil",Record TV
+
+#EXTINF:-1 tvg-id="RecordTV.br@SD" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/record-br.png?raw=true" group-title="04 • BRASIL",Record TV
 https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
-#EXTINF:-1 tvg-id="40gtv.br@SD" tvg-logo="https://imgur.com/j1IJco4.png" group-title="Brasil",TV Gazeta
+
+#EXTINF:-1 tvg-id="40gtv.br@SD" tvg-logo="https://imgur.com/j1IJco4.png" group-title="04 • BRASIL",TV Gazeta
 https://tv.nuvemplay.live/hls/40gtv/stream.m3u8
-#EXTINF:-1 tvg-id="record_news.br@SD" tvg-logo="https://i.imgur.com/HZDRG0K.png" group-title="Brasil",Record News
+
+#EXTINF:-1 tvg-id="record_news.br@SD" tvg-logo="https://i.imgur.com/HZDRG0K.png" group-title="04 • BRASIL",Record News
 http://186.219.52.187/record_news/index.m3u8
-#EXTINF:-1 tvg-id="BAND_NEWS.br@SD" tvg-logo="https://logodownload.org/wp-content/uploads/2017/11/bandnews-logo.png" group-title="Brasil",BandNews
+
+#EXTINF:-1 tvg-id="BAND_NEWS.br@SD" tvg-logo="https://logodownload.org/wp-content/uploads/2017/11/bandnews-logo.png" group-title="04 • BRASIL",BandNews
 http://170.83.16.50/BAND_NEWS/index.m3u8
-#EXTINF:-1 tvg-id="JovemPanNews.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/41/Logotipo_da_TV_Jovem_Pan_News.png" group-title="Brasil",Jovem Pan News
+
+#EXTINF:-1 tvg-id="JovemPanNews.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/41/Logotipo_da_TV_Jovem_Pan_News.png" group-title="04 • BRASIL",Jovem Pan News
 http://186.219.52.187/jp_news/index.m3u8
-#EXTINF:-1 tvg-id="COMBrasil.br" tvg-logo="https://i.imgur.com/c8ztQnF.png" group-title="Brasil",COM Brasil
+
+#EXTINF:-1 tvg-id="COMBrasil.br" tvg-logo="https://i.imgur.com/c8ztQnF.png" group-title="04 • BRASIL",COM Brasil
 https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8
-#EXTINF:-1 tvg-id="RecordNews.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/46/Record_News_logo_2023.svg" group-title="Brasil",Record News (Alt)
+
+#EXTINF:-1 tvg-id="RecordNews.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/46/Record_News_logo_2023.svg" group-title="04 • BRASIL",Record News (Alt)
 https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
-#EXTINF:-1 tvg-id="RedeBrasil.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/Marca_rede_brasil_rgb-color.png" group-title="Brasil",Rede Brasil
+
+#EXTINF:-1 tvg-id="RedeBrasil.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/Marca_rede_brasil_rgb-color.png" group-title="04 • BRASIL",Rede Brasil
 https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8
-#EXTINF:-1 tvg-id="TVCamara.br" tvg-logo="https://i.imgur.com/UpV2PRk.png" group-title="Brasil",TV Câmara
+
+#EXTINF:-1 tvg-id="TVCamara.br" tvg-logo="https://i.imgur.com/UpV2PRk.png" group-title="04 • BRASIL",TV Câmara
 https://stream3.camara.gov.br/tv1/manifest.m3u8
-#EXTINF:-1 tvg-id="TVERS.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Logotipo_da_TVE_RS.png" group-title="Brasil",TVE RS
+
+#EXTINF:-1 tvg-id="TVERS.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Logotipo_da_TVE_RS.png" group-title="04 • BRASIL",TVE RS
 http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
-#EXTINF:-1 tvg-id="TVCultura.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/82/Cultura_logo_2013.svg" group-title="Brasil",TV Cultura
+
+#EXTINF:-1 tvg-id="TVCultura.br" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/82/Cultura_logo_2013.svg" group-title="04 • BRASIL",TV Cultura
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
-#EXTINF:-1 tvg-id="AdrenalinaPuraTV.us@Brazil" tvg-logo="https://i.imgur.com/Pvid2iH.png" group-title="Brasil",Adrenalina Pura TV
+
+#EXTINF:-1 tvg-id="AdrenalinaPuraTV.us@Brazil" tvg-logo="https://i.imgur.com/Pvid2iH.png" group-title="04 • BRASIL",Adrenalina Pura TV
 https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/cnnbr.png" group-title="Brasil",CNN Brasil (1080p)
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/cnnbr.png" group-title="04 • BRASIL",CNN Brasil (1080p)
 https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://imgur.com/JA9LFW6.png" group-title="Brasil",Bem Melhor
+
+#EXTINF:-1 tvg-logo="https://imgur.com/JA9LFW6.png" group-title="04 • BRASIL",Bem Melhor
 https://video01.logicahost.com.br/bemmelhor/bemmelhor/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 group-title="Brasil",24H NEWS
+
+#EXTINF:-1 group-title="04 • BRASIL",24H NEWS
 https://cdn-5.nxplay.com.br/24H_NEWS/tracks-v1a1/mono.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 group-title="Brasil",AGRO CANAL
+
+#EXTINF:-1 group-title="04 • BRASIL",AGRO CANAL
 https://cdn-5.nxplay.com.br/AGRO_CANAL/tracks-v1a1/mono.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 group-title="Brasil",ASTRAL TV
+
+#EXTINF:-1 group-title="04 • BRASIL",ASTRAL TV
 https://cdn-5.nxplay.com.br/TV_ASTRAL/tracks-v1a1/mono.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 group-title="Brasil",CLUBINHO FUN
+
+#EXTINF:-1 group-title="04 • BRASIL",CLUBINHO FUN
 https://cdn-5.nxplay.com.br/CLUBINHO/tracks-v1a1/mono.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 group-title="Brasil",DREAM WORKS
+
+#EXTINF:-1 group-title="04 • BRASIL",DREAM WORKS
 https://cdn-5.nxplay.com.br/DREAMWORKS/mono.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 group-title="Brasil",E!
+
+#EXTINF:-1 group-title="04 • BRASIL",E!
 https://cdn-5.nxplay.com.br/E_BRASIL/tracks-v1a1/mono.m3u8?checkedby:iptvcat.net
 
-#############################################
-# PLUTO TV
-#############################################
-#EXTINF:-1 tvg-id="5fa15ad6367e170007cdd098" tvg-logo="https://images.pluto.tv/channels/5fa15ad6367e170007cdd098/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Ficção Científica
+#EXTINF:-1 tvg-id="5fa15ad6367e170007cdd098" tvg-logo="https://images.pluto.tv/channels/5fa15ad6367e170007cdd098/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Ficção Científica
 https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8
-#EXTINF:-1 tvg-id="663b9dc7cb3ea10008f1a0ce" tvg-logo="https://images.pluto.tv/channels/663b9dc7cb3ea10008f1a0ce/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Bang Bang
+
+#EXTINF:-1 tvg-id="663b9dc7cb3ea10008f1a0ce" tvg-logo="https://images.pluto.tv/channels/663b9dc7cb3ea10008f1a0ce/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Bang Bang
 https://jmp2.uk/plu-663b9dc7cb3ea10008f1a0ce.m3u8
-#EXTINF:-1 tvg-id="66aa67493a4ad2000806d91b" tvg-logo="https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Terror Trash
+
+#EXTINF:-1 tvg-id="66aa67493a4ad2000806d91b" tvg-logo="https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Terror Trash
 https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
-#EXTINF:-1 tvg-id="62c5d32e2c48f9000715b6e9" tvg-logo="https://images.pluto.tv/channels/62c5d32e2c48f9000715b6e9/colorLogoPNG.png" group-title="Pluto TV",Runtime
+
+#EXTINF:-1 tvg-id="62c5d32e2c48f9000715b6e9" tvg-logo="https://images.pluto.tv/channels/62c5d32e2c48f9000715b6e9/colorLogoPNG.png" group-title="05 • PLUTO TV",Runtime
 https://jmp2.uk/plu-62c5d32e2c48f9000715b6e9.m3u8
-#EXTINF:-1 tvg-id="6a7cb5b545b3c0d1f72dcca8" tvg-logo="https://images.pluto.tv/channels/6a7cb5b545b3c0d1f72dcca8/colorLogoPNG_1792532269275.png" group-title="Pluto TV",Pluto TV Romance de Natal
+
+#EXTINF:-1 tvg-id="6a7cb5b545b3c0d1f72dcca8" tvg-logo="https://images.pluto.tv/channels/6a7cb5b545b3c0d1f72dcca8/colorLogoPNG_1792532269275.png" group-title="05 • PLUTO TV",Pluto TV Romance de Natal
 https://jmp2.uk/plu-6a7cb5b545b3c0d1f72dcca8.m3u8
-#EXTINF:-1 tvg-id="6a7cb5950c9f5239c2168f10" tvg-logo="https://images.pluto.tv/channels/6a7cb5950c9f5239c2168f10/colorLogoPNG_1792164853182.png" group-title="Pluto TV",Pluto TV Natal em Família
+
+#EXTINF:-1 tvg-id="6a7cb5950c9f5239c2168f10" tvg-logo="https://images.pluto.tv/channels/6a7cb5950c9f5239c2168f10/colorLogoPNG_1792164853182.png" group-title="05 • PLUTO TV",Pluto TV Natal em Família
 https://jmp2.uk/plu-6a7cb5950c9f5239c2168f10.m3u8
-#EXTINF:-1 tvg-id="6a7cb568611342bebf046a90" tvg-logo="https://images.pluto.tv/channels/6a7cb568611342bebf046a90/colorLogoPNG_1792532112145.png" group-title="Pluto TV",Pluto TV Espírito de Natal
+
+#EXTINF:-1 tvg-id="6a7cb568611342bebf046a90" tvg-logo="https://images.pluto.tv/channels/6a7cb568611342bebf046a90/colorLogoPNG_1792532112145.png" group-title="05 • PLUTO TV",Pluto TV Espírito de Natal
 https://jmp2.uk/plu-6a7cb568611342bebf046a90.m3u8
-#EXTINF:-1 tvg-id="68d193184251718916945fb7" tvg-logo="https://images.pluto.tv/channels/68d193184251718916945fb7/colorLogoPNG_1761672326841.png" group-title="Pluto TV",Tempero de Fim de Ano
+
+#EXTINF:-1 tvg-id="68d193184251718916945fb7" tvg-logo="https://images.pluto.tv/channels/68d193184251718916945fb7/colorLogoPNG_1761672326841.png" group-title="05 • PLUTO TV",Tempero de Fim de Ano
 https://jmp2.uk/plu-68d193184251718916945fb7.m3u8
-#EXTINF:-1 tvg-id="6474ab5cdc7a760008745008" tvg-logo="https://images.pluto.tv/channels/6474ab5cdc7a760008745008/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Séries Criminais
+
+#EXTINF:-1 tvg-id="6474ab5cdc7a760008745008" tvg-logo="https://images.pluto.tv/channels/6474ab5cdc7a760008745008/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Séries Criminais
 https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8
-#EXTINF:-1 tvg-id="63eb9c5351f5d000085e8d7e" tvg-logo="https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png" group-title="Pluto TV",CSI: Miami
+
+#EXTINF:-1 tvg-id="63eb9c5351f5d000085e8d7e" tvg-logo="https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png" group-title="05 • PLUTO TV",CSI: Miami
 https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8
-#EXTINF:-1 tvg-id="69fcc8cfb83300b380051794" tvg-logo="https://images.pluto.tv/channels/69fcc8cfb83300b380051794/colorLogoPNG_1783364234495.png" group-title="Pluto TV",Blue Bloods
+
+#EXTINF:-1 tvg-id="69fcc8cfb83300b380051794" tvg-logo="https://images.pluto.tv/channels/69fcc8cfb83300b380051794/colorLogoPNG_1783364234495.png" group-title="05 • PLUTO TV",Blue Bloods
 https://jmp2.uk/plu-69fcc8cfb83300b380051794.m3u8
-#EXTINF:-1 tvg-id="63eb9fdda995710008991c54" tvg-logo="https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png" group-title="Pluto TV",Ncis
+
+#EXTINF:-1 tvg-id="63eb9fdda995710008991c54" tvg-logo="https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png" group-title="05 • PLUTO TV",Ncis
 https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
-#EXTINF:-1 tvg-id="67f960c5441853fe50e7afc1" tvg-logo="https://images.pluto.tv/channels/67f960c5441853fe50e7afc1/colorLogoPNG_1747430170532.png" group-title="Pluto TV",Numbers
+
+#EXTINF:-1 tvg-id="67f960c5441853fe50e7afc1" tvg-logo="https://images.pluto.tv/channels/67f960c5441853fe50e7afc1/colorLogoPNG_1747430170532.png" group-title="05 • PLUTO TV",Numbers
 https://jmp2.uk/plu-67f960c5441853fe50e7afc1.m3u8
-#EXTINF:-1 tvg-id="6474ab1da51cb80008bfb5f4" tvg-logo="https://images.pluto.tv/channels/6474ab1da51cb80008bfb5f4/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Séries Ação
+
+#EXTINF:-1 tvg-id="6474ab1da51cb80008bfb5f4" tvg-logo="https://images.pluto.tv/channels/6474ab1da51cb80008bfb5f4/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Séries Ação
 https://jmp2.uk/plu-6474ab1da51cb80008bfb5f4.m3u8
-#EXTINF:-1 tvg-id="64ff2d8c6625510008c5a512" tvg-logo="https://images.pluto.tv/channels/64ff2d8c6625510008c5a512/colorLogoPNG.png" group-title="Pluto TV",Rookie Blue
+
+#EXTINF:-1 tvg-id="64ff2d8c6625510008c5a512" tvg-logo="https://images.pluto.tv/channels/64ff2d8c6625510008c5a512/colorLogoPNG.png" group-title="05 • PLUTO TV",Rookie Blue
 https://jmp2.uk/plu-64ff2d8c6625510008c5a512.m3u8
-#EXTINF:-1 tvg-id="63d2ba2f60bc8f0008981a0e" tvg-logo="https://images.pluto.tv/channels/63d2ba2f60bc8f0008981a0e/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Séries Sci-Fi
+
+#EXTINF:-1 tvg-id="63d2ba2f60bc8f0008981a0e" tvg-logo="https://images.pluto.tv/channels/63d2ba2f60bc8f0008981a0e/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Séries Sci-Fi
 https://jmp2.uk/plu-63d2ba2f60bc8f0008981a0e.m3u8
-#EXTINF:-1 tvg-id="66b3af48d2d50d00083d6936" tvg-logo="https://images.pluto.tv/channels/66b3af48d2d50d00083d6936/colorLogoPNG_1785430432127.png" group-title="Pluto TV",Z Nation
+
+#EXTINF:-1 tvg-id="66b3af48d2d50d00083d6936" tvg-logo="https://images.pluto.tv/channels/66b3af48d2d50d00083d6936/colorLogoPNG_1785430432127.png" group-title="05 • PLUTO TV",Z Nation
 https://jmp2.uk/plu-66b3af48d2d50d00083d6936.m3u8
-#EXTINF:-1 tvg-id="67e59a6557487a8b7fe73e23" tvg-logo="https://images.pluto.tv/channels/67e59a6557487a8b7fe73e23/colorLogoPNG_1745618050777.png" group-title="Pluto TV",A Caçadora de Relíquias
+
+#EXTINF:-1 tvg-id="67e59a6557487a8b7fe73e23" tvg-logo="https://images.pluto.tv/channels/67e59a6557487a8b7fe73e23/colorLogoPNG_1745618050777.png" group-title="05 • PLUTO TV",A Caçadora de Relíquias
 https://jmp2.uk/plu-67e59a6557487a8b7fe73e23.m3u8
-#EXTINF:-1 tvg-id="65f060d84e01740008d7421f" tvg-logo="https://images.pluto.tv/channels/65f060d84e01740008d7421f/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Séries Drama
+
+#EXTINF:-1 tvg-id="65f060d84e01740008d7421f" tvg-logo="https://images.pluto.tv/channels/65f060d84e01740008d7421f/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Séries Drama
 https://jmp2.uk/plu-65f060d84e01740008d7421f.m3u8
-#EXTINF:-1 tvg-id="691627e4a29a6123e400b3e0" tvg-logo="https://images.pluto.tv/channels/691627e4a29a6123e400b3e0/colorLogoPNG_1764878235665.png" group-title="Pluto TV",Pluto TV Séries Novelescas
+
+#EXTINF:-1 tvg-id="691627e4a29a6123e400b3e0" tvg-logo="https://images.pluto.tv/channels/691627e4a29a6123e400b3e0/colorLogoPNG_1764878235665.png" group-title="05 • PLUTO TV",Pluto TV Séries Novelescas
 https://jmp2.uk/plu-691627e4a29a6123e400b3e0.m3u8
-#EXTINF:-1 tvg-id="67f9602ee173fa5664fafae8" tvg-logo="https://images.pluto.tv/channels/67f9602ee173fa5664fafae8/colorLogoPNG_1747333127716.png" group-title="Pluto TV",Charmed: Jovens Bruxas
+
+#EXTINF:-1 tvg-id="67f9602ee173fa5664fafae8" tvg-logo="https://images.pluto.tv/channels/67f9602ee173fa5664fafae8/colorLogoPNG_1747333127716.png" group-title="05 • PLUTO TV",Charmed: Jovens Bruxas
 https://jmp2.uk/plu-67f9602ee173fa5664fafae8.m3u8
-#EXTINF:-1 tvg-id="655e5bc94261ca000810cb17" tvg-logo="https://images.pluto.tv/channels/655e5bc94261ca000810cb17/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Séries Comédia
+
+#EXTINF:-1 tvg-id="655e5bc94261ca000810cb17" tvg-logo="https://images.pluto.tv/channels/655e5bc94261ca000810cb17/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Séries Comédia
 https://jmp2.uk/plu-655e5bc94261ca000810cb17.m3u8
-#EXTINF:-1 tvg-id="69c71615a8ef5d7f33e7322e" tvg-logo="https://images.pluto.tv/channels/69c71615a8ef5d7f33e7322e/colorLogoPNG_1781636161115.png" group-title="Pluto TV",Pluto TV Séries Família
+
+#EXTINF:-1 tvg-id="69c71615a8ef5d7f33e7322e" tvg-logo="https://images.pluto.tv/channels/69c71615a8ef5d7f33e7322e/colorLogoPNG_1781636161115.png" group-title="05 • PLUTO TV",Pluto TV Séries Família
 https://jmp2.uk/plu-69c71615a8ef5d7f33e7322e.m3u8
-#EXTINF:-1 tvg-id="5ff768b6a4c8b80008498610" tvg-logo="https://images.pluto.tv/channels/5ff768b6a4c8b80008498610/colorLogoPNG_1784064875197.png" group-title="Pluto TV",BET Pluto TV
+
+#EXTINF:-1 tvg-id="5ff768b6a4c8b80008498610" tvg-logo="https://images.pluto.tv/channels/5ff768b6a4c8b80008498610/colorLogoPNG_1784064875197.png" group-title="05 • PLUTO TV",BET Pluto TV
 https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8
-#EXTINF:-1 tvg-id="64e501eec630a900088ed0f8" tvg-logo="https://images.pluto.tv/channels/64e501eec630a900088ed0f8/colorLogoPNG.png" group-title="Pluto TV",Clube do Terror
+
+#EXTINF:-1 tvg-id="64e501eec630a900088ed0f8" tvg-logo="https://images.pluto.tv/channels/64e501eec630a900088ed0f8/colorLogoPNG.png" group-title="05 • PLUTO TV",Clube do Terror
 https://jmp2.uk/plu-64e501eec630a900088ed0f8.m3u8
-#EXTINF:-1 tvg-id="5f99ac4fded33000078f29ab" tvg-logo="https://images.pluto.tv/channels/5f99ac4fded33000078f29ab/colorLogoPNG_1753988616763.png" group-title="Pluto TV",Pluto TV Star Trek
+
+#EXTINF:-1 tvg-id="5f99ac4fded33000078f29ab" tvg-logo="https://images.pluto.tv/channels/5f99ac4fded33000078f29ab/colorLogoPNG_1753988616763.png" group-title="05 • PLUTO TV",Pluto TV Star Trek
 https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8
-#EXTINF:-1 tvg-id="69162ad79505d0f3b1ebf07d" tvg-logo="https://images.pluto.tv/channels/69162ad79505d0f3b1ebf07d/colorLogoPNG_1766066212478.png" group-title="Pluto TV",Jornada nas Estrelas - A Nova Geração
+
+#EXTINF:-1 tvg-id="69162ad79505d0f3b1ebf07d" tvg-logo="https://images.pluto.tv/channels/69162ad79505d0f3b1ebf07d/colorLogoPNG_1766066212478.png" group-title="05 • PLUTO TV",Jornada nas Estrelas - A Nova Geração
 https://jmp2.uk/plu-69162ad79505d0f3b1ebf07d.m3u8
-#EXTINF:-1 tvg-id="69162af591700f4c4c135c95" tvg-logo="https://images.pluto.tv/channels/69162af591700f4c4c135c95/colorLogoPNG_1766066526851.png" group-title="Pluto TV",Jornada nas Estrelas - Deep Space Nine
+
+#EXTINF:-1 tvg-id="69162af591700f4c4c135c95" tvg-logo="https://images.pluto.tv/channels/69162af591700f4c4c135c95/colorLogoPNG_1766066526851.png" group-title="05 • PLUTO TV",Jornada nas Estrelas - Deep Space Nine
 https://jmp2.uk/plu-69162af591700f4c4c135c95.m3u8
-#EXTINF:-1 tvg-id="69162b1ef189e235142b17ab" tvg-logo="https://images.pluto.tv/channels/69162b1ef189e235142b17ab/colorLogoPNG_1766150123044.png" group-title="Pluto TV",Jornada nas Estrelas - Voyager
+
+#EXTINF:-1 tvg-id="69162b1ef189e235142b17ab" tvg-logo="https://images.pluto.tv/channels/69162b1ef189e235142b17ab/colorLogoPNG_1766150123044.png" group-title="05 • PLUTO TV",Jornada nas Estrelas - Voyager
 https://jmp2.uk/plu-69162b1ef189e235142b17ab.m3u8
-#EXTINF:-1 tvg-id="6aa9606aaf45eb18db1928c4" tvg-logo="https://images.pluto.tv/channels/6aa9606aaf45eb18db1928c4/colorLogoPNG_1790087675320.png" group-title="Pluto TV",The Nanny
+
+#EXTINF:-1 tvg-id="6aa9606aaf45eb18db1928c4" tvg-logo="https://images.pluto.tv/channels/6aa9606aaf45eb18db1928c4/colorLogoPNG_1790087675320.png" group-title="05 • PLUTO TV",The Nanny
 https://jmp2.uk/plu-6aa9606aaf45eb18db1928c4.m3u8
-#EXTINF:-1 tvg-id="631fa8dd7f25240007099a40" tvg-logo="https://images.pluto.tv/channels/631fa8dd7f25240007099a40/colorLogoPNG.png" group-title="Pluto TV",A Feiticeira
+
+#EXTINF:-1 tvg-id="631fa8dd7f25240007099a40" tvg-logo="https://images.pluto.tv/channels/631fa8dd7f25240007099a40/colorLogoPNG.png" group-title="05 • PLUTO TV",A Feiticeira
 https://jmp2.uk/plu-631fa8dd7f25240007099a40.m3u8
-#EXTINF:-1 tvg-id="61f1d27a189ed10007b7393e" tvg-logo="https://images.pluto.tv/channels/61f1d27a189ed10007b7393e/colorLogoPNG.png" group-title="Pluto TV",Diff'rent Strokes Arnold
+
+#EXTINF:-1 tvg-id="61f1d27a189ed10007b7393e" tvg-logo="https://images.pluto.tv/channels/61f1d27a189ed10007b7393e/colorLogoPNG.png" group-title="05 • PLUTO TV",Diff'rent Strokes Arnold
 https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8
-#EXTINF:-1 tvg-id="63eb9dc84e83e70008abea92" tvg-logo="https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/colorLogoPNG.png" group-title="Pluto TV",MacGyver
+
+#EXTINF:-1 tvg-id="63eb9dc84e83e70008abea92" tvg-logo="https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/colorLogoPNG.png" group-title="05 • PLUTO TV",MacGyver
 https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8
-#EXTINF:-1 tvg-id="62052d3b4eeb740007fbe125" tvg-logo="https://images.pluto.tv/channels/62052d3b4eeb740007fbe125/colorLogoPNG_1732044609381.png" group-title="Pluto TV",O Homem que veio do Céu
+
+#EXTINF:-1 tvg-id="62052d3b4eeb740007fbe125" tvg-logo="https://images.pluto.tv/channels/62052d3b4eeb740007fbe125/colorLogoPNG_1732044609381.png" group-title="05 • PLUTO TV",O Homem que veio do Céu
 https://jmp2.uk/plu-62052d3b4eeb740007fbe125.m3u8
-#EXTINF:-1 tvg-id="5ff609de50ab210008025c1b" tvg-logo="https://images.pluto.tv/channels/5ff609de50ab210008025c1b/colorLogoPNG.png" group-title="Pluto TV",Tokusato
+
+#EXTINF:-1 tvg-id="5ff609de50ab210008025c1b" tvg-logo="https://images.pluto.tv/channels/5ff609de50ab210008025c1b/colorLogoPNG.png" group-title="05 • PLUTO TV",Tokusato
 https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8
-#EXTINF:-1 tvg-id="655e5c4d2c46f3000877a54b" tvg-logo="https://images.pluto.tv/channels/655e5c4d2c46f3000877a54b/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Desenhos Clássicos
+
+#EXTINF:-1 tvg-id="655e5c4d2c46f3000877a54b" tvg-logo="https://images.pluto.tv/channels/655e5c4d2c46f3000877a54b/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Desenhos Clássicos
 https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8
-#EXTINF:-1 tvg-id="68b88ae1943f6fb1fb2ad749" tvg-logo="https://images.pluto.tv/channels/68b88ae1943f6fb1fb2ad749/colorLogoPNG_1762273919644.png" group-title="Pluto TV",Os Smurfs
+
+#EXTINF:-1 tvg-id="68b88ae1943f6fb1fb2ad749" tvg-logo="https://images.pluto.tv/channels/68b88ae1943f6fb1fb2ad749/colorLogoPNG_1762273919644.png" group-title="05 • PLUTO TV",Os Smurfs
 https://jmp2.uk/plu-68b88ae1943f6fb1fb2ad749.m3u8
-#EXTINF:-1 tvg-id="69162648d03565d6c8c8df97" tvg-logo="https://images.pluto.tv/channels/69162648d03565d6c8c8df97/colorLogoPNG_1769479138027.png" group-title="Pluto TV",Inspetor Bugiganga
+
+#EXTINF:-1 tvg-id="69162648d03565d6c8c8df97" tvg-logo="https://images.pluto.tv/channels/69162648d03565d6c8c8df97/colorLogoPNG_1769479138027.png" group-title="05 • PLUTO TV",Inspetor Bugiganga
 https://jmp2.uk/plu-69162648d03565d6c8c8df97.m3u8
-#EXTINF:-1 tvg-id="677d93f37bffa600080795e7" tvg-logo="https://images.pluto.tv/channels/677d93f37bffa600080795e7/colorLogoPNG.png" group-title="Pluto TV",Popeye
+
+#EXTINF:-1 tvg-id="677d93f37bffa600080795e7" tvg-logo="https://images.pluto.tv/channels/677d93f37bffa600080795e7/colorLogoPNG.png" group-title="05 • PLUTO TV",Popeye
 https://jmp2.uk/plu-677d93f37bffa600080795e7.m3u8
-#EXTINF:-1 tvg-id="5f512365abe1f50007d3ff56" tvg-logo="https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoPNG_1785430486083.png" group-title="Pluto TV",Pluto TV Novelas
+
+#EXTINF:-1 tvg-id="5f512365abe1f50007d3ff56" tvg-logo="https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoPNG_1785430486083.png" group-title="05 • PLUTO TV",Pluto TV Novelas
 https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8
-#EXTINF:-1 tvg-id="6a281d2bd1e6d3ba6b553c7c" tvg-logo="https://images.pluto.tv/channels/6a281d2bd1e6d3ba6b553c7c/colorLogoPNG_1782245265151.png" group-title="Pluto TV",Novelíssima
+
+#EXTINF:-1 tvg-id="6a281d2bd1e6d3ba6b553c7c" tvg-logo="https://images.pluto.tv/channels/6a281d2bd1e6d3ba6b553c7c/colorLogoPNG_1782245265151.png" group-title="05 • PLUTO TV",Novelíssima
 https://jmp2.uk/plu-6a281d2bd1e6d3ba6b553c7c.m3u8
-#EXTINF:-1 tvg-id="6a565d9022790c74de2e98f6" tvg-logo="https://images.pluto.tv/channels/6a565d9022790c74de2e98f6/colorLogoPNG_1784045368402.png" group-title="Pluto TV",Amor de Aluguel by Noverama TV
+
+#EXTINF:-1 tvg-id="6a565d9022790c74de2e98f6" tvg-logo="https://images.pluto.tv/channels/6a565d9022790c74de2e98f6/colorLogoPNG_1784045368402.png" group-title="05 • PLUTO TV",Amor de Aluguel by Noverama TV
 https://jmp2.uk/plu-6a565d9022790c74de2e98f6.m3u8
-#EXTINF:-1 tvg-id="69c716efeac9a2720ebcaaff" tvg-logo="https://images.pluto.tv/channels/69c716efeac9a2720ebcaaff/colorLogoPNG_1781797595430.png" group-title="Pluto TV",Grachi
+
+#EXTINF:-1 tvg-id="69c716efeac9a2720ebcaaff" tvg-logo="https://images.pluto.tv/channels/69c716efeac9a2720ebcaaff/colorLogoPNG_1781797595430.png" group-title="05 • PLUTO TV",Grachi
 https://jmp2.uk/plu-69c716efeac9a2720ebcaaff.m3u8
-#EXTINF:-1 tvg-id="6077045b6031bd00078de127" tvg-logo="https://images.pluto.tv/channels/6077045b6031bd00078de127/colorLogoPNG_1785430539950.png" group-title="Pluto TV",MasterChef
+
+#EXTINF:-1 tvg-id="6077045b6031bd00078de127" tvg-logo="https://images.pluto.tv/channels/6077045b6031bd00078de127/colorLogoPNG_1785430539950.png" group-title="05 • PLUTO TV",MasterChef
 https://jmp2.uk/plu-6077045b6031bd00078de127.m3u8
-#EXTINF:-1 tvg-id="681110afc188aa63faa147e0" tvg-logo="https://images.pluto.tv/channels/681110afc188aa63faa147e0/colorLogoPNG_1749226372857.png" group-title="Pluto TV",MasterChef Brasil Profissionais
+
+#EXTINF:-1 tvg-id="681110afc188aa63faa147e0" tvg-logo="https://images.pluto.tv/channels/681110afc188aa63faa147e0/colorLogoPNG_1749226372857.png" group-title="05 • PLUTO TV",MasterChef Brasil Profissionais
 https://jmp2.uk/plu-681110afc188aa63faa147e0.m3u8
-#EXTINF:-1 tvg-id="681111be5e0764e297fb200e" tvg-logo="https://images.pluto.tv/channels/681111be5e0764e297fb200e/colorLogoPNG_1749582970597.png" group-title="Pluto TV",Mais MasterChef Brasil
+
+#EXTINF:-1 tvg-id="681111be5e0764e297fb200e" tvg-logo="https://images.pluto.tv/channels/681111be5e0764e297fb200e/colorLogoPNG_1749582970597.png" group-title="05 • PLUTO TV",Mais MasterChef Brasil
 https://jmp2.uk/plu-681111be5e0764e297fb200e.m3u8
-#EXTINF:-1 tvg-id="69fca82395df3283d2b60ef9" tvg-logo="https://images.pluto.tv/channels/69fca82395df3283d2b60ef9/colorLogoPNG_1785430626504.png" group-title="Pluto TV",Topa ou Não Topa EUA
+
+#EXTINF:-1 tvg-id="69fca82395df3283d2b60ef9" tvg-logo="https://images.pluto.tv/channels/69fca82395df3283d2b60ef9/colorLogoPNG_1785430626504.png" group-title="05 • PLUTO TV",Topa ou Não Topa EUA
 https://jmp2.uk/plu-69fca82395df3283d2b60ef9.m3u8
-#EXTINF:-1 tvg-id="604b91e0692f770007d9f33f" tvg-logo="https://images.pluto.tv/channels/604b91e0692f770007d9f33f/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Shows por Stingray
+
+#EXTINF:-1 tvg-id="604b91e0692f770007d9f33f" tvg-logo="https://images.pluto.tv/channels/604b91e0692f770007d9f33f/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Shows por Stingray
 https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8
-#EXTINF:-1 tvg-id="5f1213ba0ecebc00070e170f" tvg-logo="https://images.pluto.tv/channels/5f1213ba0ecebc00070e170f/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Natureza
+
+#EXTINF:-1 tvg-id="5f1213ba0ecebc00070e170f" tvg-logo="https://images.pluto.tv/channels/5f1213ba0ecebc00070e170f/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Natureza
 https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8
-#EXTINF:-1 tvg-id="681ba2ad93d3d19bcab47433" tvg-logo="https://images.pluto.tv/channels/681ba2ad93d3d19bcab47433/colorLogoPNG_1785430696843.png" group-title="Pluto TV",NatureTime
+
+#EXTINF:-1 tvg-id="681ba2ad93d3d19bcab47433" tvg-logo="https://images.pluto.tv/channels/681ba2ad93d3d19bcab47433/colorLogoPNG_1785430696843.png" group-title="05 • PLUTO TV",NatureTime
 https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8
-#EXTINF:-1 tvg-id="604a8dedbca75b0007b1c753" tvg-logo="https://images.pluto.tv/channels/604a8dedbca75b0007b1c753/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Paisagens por Stingray
+
+#EXTINF:-1 tvg-id="604a8dedbca75b0007b1c753" tvg-logo="https://images.pluto.tv/channels/604a8dedbca75b0007b1c753/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Paisagens por Stingray
 https://jmp2.uk/plu-604a8dedbca75b0007b1c753.m3u8
-#EXTINF:-1 tvg-id="6474aa984cfc2c0008883a92" tvg-logo="https://images.pluto.tv/channels/6474aa984cfc2c0008883a92/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Animais
+
+#EXTINF:-1 tvg-id="6474aa984cfc2c0008883a92" tvg-logo="https://images.pluto.tv/channels/6474aa984cfc2c0008883a92/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Animais
 https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8
-#EXTINF:-1 tvg-id="6a74c028c1842722eafad356" tvg-logo="https://images.pluto.tv/channels/6a74c028c1842722eafad356/colorLogoPNG_1789406891412.png" group-title="Pluto TV",Stingray Cityscapes
+
+#EXTINF:-1 tvg-id="6a74c028c1842722eafad356" tvg-logo="https://images.pluto.tv/channels/6a74c028c1842722eafad356/colorLogoPNG_1789406891412.png" group-title="05 • PLUTO TV",Stingray Cityscapes
 https://jmp2.uk/plu-6a74c028c1842722eafad356.m3u8
-#EXTINF:-1 tvg-id="5f32d4d9ec194100070c7449" tvg-logo="https://images.pluto.tv/channels/5f32d4d9ec194100070c7449/colorLogoPNG_1732044921019.png" group-title="Pluto TV",Pluto TV Vida Real
+
+#EXTINF:-1 tvg-id="5f32d4d9ec194100070c7449" tvg-logo="https://images.pluto.tv/channels/5f32d4d9ec194100070c7449/colorLogoPNG_1732044921019.png" group-title="05 • PLUTO TV",Pluto TV Vida Real
 https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8
-#EXTINF:-1 tvg-id="656e2a4b4261ca00083aa99e" tvg-logo="https://images.pluto.tv/channels/656e2a4b4261ca00083aa99e/colorLogoPNG.png" group-title="Pluto TV",Acumuladores Obsessivos
+
+#EXTINF:-1 tvg-id="656e2a4b4261ca00083aa99e" tvg-logo="https://images.pluto.tv/channels/656e2a4b4261ca00083aa99e/colorLogoPNG.png" group-title="05 • PLUTO TV",Acumuladores Obsessivos
 https://jmp2.uk/plu-656e2a4b4261ca00083aa99e.m3u8
-#EXTINF:-1 tvg-id="69fca7fadf0b6d462c0a0ac3" tvg-logo="https://images.pluto.tv/channels/69fca7fadf0b6d462c0a0ac3/colorLogoPNG_1778593398701.png" group-title="Pluto TV",Sobrevivi
+
+#EXTINF:-1 tvg-id="69fca7fadf0b6d462c0a0ac3" tvg-logo="https://images.pluto.tv/channels/69fca7fadf0b6d462c0a0ac3/colorLogoPNG_1778593398701.png" group-title="05 • PLUTO TV",Sobrevivi
 https://jmp2.uk/plu-69fca7fadf0b6d462c0a0ac3.m3u8
-#EXTINF:-1 tvg-id="61bb72a7bf8c520007a8fd27" tvg-logo="https://images.pluto.tv/channels/61bb72a7bf8c520007a8fd27/colorLogoPNG.png" group-title="Pluto TV",Pronto-socorro: Histórias De Emergência
+
+#EXTINF:-1 tvg-id="61bb72a7bf8c520007a8fd27" tvg-logo="https://images.pluto.tv/channels/61bb72a7bf8c520007a8fd27/colorLogoPNG.png" group-title="05 • PLUTO TV",Pronto-socorro: Histórias De Emergência
 https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8
-#EXTINF:-1 tvg-id="64ad7394798def00087b2bfe" tvg-logo="https://images.pluto.tv/channels/64ad7394798def00087b2bfe/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Negócio Fechado
+
+#EXTINF:-1 tvg-id="64ad7394798def00087b2bfe" tvg-logo="https://images.pluto.tv/channels/64ad7394798def00087b2bfe/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Negócio Fechado
 https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8
-#EXTINF:-1 tvg-id="6014761dfb91870008ea6463" tvg-logo="https://images.pluto.tv/channels/6014761dfb91870008ea6463/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Turbo
+
+#EXTINF:-1 tvg-id="6014761dfb91870008ea6463" tvg-logo="https://images.pluto.tv/channels/6014761dfb91870008ea6463/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Turbo
 https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8
-#EXTINF:-1 tvg-id="6298bd10d88ef000073f16b7" tvg-logo="https://images.pluto.tv/channels/6298bd10d88ef000073f16b7/colorLogoPNG.png" group-title="Pluto TV",Smithsonian Channel Pluto TV
+
+#EXTINF:-1 tvg-id="6298bd10d88ef000073f16b7" tvg-logo="https://images.pluto.tv/channels/6298bd10d88ef000073f16b7/colorLogoPNG.png" group-title="05 • PLUTO TV",Smithsonian Channel Pluto TV
 https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8
-#EXTINF:-1 tvg-id="5f1ef1a8cec6be00072a7ac9" tvg-logo="https://images.pluto.tv/channels/5f1ef1a8cec6be00072a7ac9/colorLogoPNG_1754405659295.png" group-title="Pluto TV",Pluto TV História
+
+#EXTINF:-1 tvg-id="5f1ef1a8cec6be00072a7ac9" tvg-logo="https://images.pluto.tv/channels/5f1ef1a8cec6be00072a7ac9/colorLogoPNG_1754405659295.png" group-title="05 • PLUTO TV",Pluto TV História
 https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8
-#EXTINF:-1 tvg-id="5fac52f142044f00078e2a51" tvg-logo="https://images.pluto.tv/channels/5fac52f142044f00078e2a51/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Mistérios
+
+#EXTINF:-1 tvg-id="5fac52f142044f00078e2a51" tvg-logo="https://images.pluto.tv/channels/5fac52f142044f00078e2a51/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Mistérios
 https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8
-#EXTINF:-1 tvg-id="6806d65e84f24b70109485fa" tvg-logo="https://images.pluto.tv/channels/6806d65e84f24b70109485fa/colorLogoPNG_1746817107468.png" group-title="Pluto TV",Pluto TV Aliens
+
+#EXTINF:-1 tvg-id="6806d65e84f24b70109485fa" tvg-logo="https://images.pluto.tv/channels/6806d65e84f24b70109485fa/colorLogoPNG_1746817107468.png" group-title="05 • PLUTO TV",Pluto TV Aliens
 https://jmp2.uk/plu-6806d65e84f24b70109485fa.m3u8
-#EXTINF:-1 tvg-id="656e2a81954b020008ed17a4" tvg-logo="https://images.pluto.tv/channels/656e2a81954b020008ed17a4/colorLogoPNG_1732041604478.png" group-title="Pluto TV",Estado Paranormal
+
+#EXTINF:-1 tvg-id="656e2a81954b020008ed17a4" tvg-logo="https://images.pluto.tv/channels/656e2a81954b020008ed17a4/colorLogoPNG_1732041604478.png" group-title="05 • PLUTO TV",Estado Paranormal
 https://jmp2.uk/plu-656e2a81954b020008ed17a4.m3u8
-#EXTINF:-1 tvg-id="5f32cf37c9ff2b00082adbc8" tvg-logo="https://images.pluto.tv/channels/5f32cf37c9ff2b00082adbc8/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Investigação
+
+#EXTINF:-1 tvg-id="5f32cf37c9ff2b00082adbc8" tvg-logo="https://images.pluto.tv/channels/5f32cf37c9ff2b00082adbc8/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Investigação
 https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8
-#EXTINF:-1 tvg-id="678fdf9e3de7c8cf948e8824" tvg-logo="https://images.pluto.tv/channels/678fdf9e3de7c8cf948e8824/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Policial
+
+#EXTINF:-1 tvg-id="678fdf9e3de7c8cf948e8824" tvg-logo="https://images.pluto.tv/channels/678fdf9e3de7c8cf948e8824/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Policial
 https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8
-#EXTINF:-1 tvg-id="638df93ae2f2a3000737c168" tvg-logo="https://images.pluto.tv/channels/638df93ae2f2a3000737c168/colorLogoPNG.png" group-title="Pluto TV",Detetives Médicos
+
+#EXTINF:-1 tvg-id="638df93ae2f2a3000737c168" tvg-logo="https://images.pluto.tv/channels/638df93ae2f2a3000737c168/colorLogoPNG.png" group-title="05 • PLUTO TV",Detetives Médicos
 https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8
-#EXTINF:-1 tvg-id="62b5c5a064163d0007b2efe6" tvg-logo="https://images.pluto.tv/channels/62b5c5a064163d0007b2efe6/colorLogoPNG.png" group-title="Pluto TV",Mistérios sem Solução
+
+#EXTINF:-1 tvg-id="62b5c5a064163d0007b2efe6" tvg-logo="https://images.pluto.tv/channels/62b5c5a064163d0007b2efe6/colorLogoPNG.png" group-title="05 • PLUTO TV",Mistérios sem Solução
 https://jmp2.uk/plu-62b5c5a064163d0007b2efe6.m3u8
-#EXTINF:-1 tvg-id="679a973a97782f0008ff4bb6" tvg-logo="https://images.pluto.tv/channels/679a973a97782f0008ff4bb6/colorLogoPNG.png" group-title="Pluto TV",Times Brasil | CNBC
+
+#EXTINF:-1 tvg-id="679a973a97782f0008ff4bb6" tvg-logo="https://images.pluto.tv/channels/679a973a97782f0008ff4bb6/colorLogoPNG.png" group-title="05 • PLUTO TV",Times Brasil | CNBC
 https://jmp2.uk/plu-679a973a97782f0008ff4bb6.m3u8
-#EXTINF:-1 tvg-id="62310f66d5888f0007534342" tvg-logo="https://images.pluto.tv/channels/62310f66d5888f0007534342/colorLogoPNG_1778002391431.png" group-title="Pluto TV",CBS News 24/7
+
+#EXTINF:-1 tvg-id="62310f66d5888f0007534342" tvg-logo="https://images.pluto.tv/channels/62310f66d5888f0007534342/colorLogoPNG_1778002391431.png" group-title="05 • PLUTO TV",CBS News 24/7
 https://jmp2.uk/plu-62310f66d5888f0007534342.m3u8
-#EXTINF:-1 tvg-id="666c9c60a7efd40008f552f0" tvg-logo="https://images.pluto.tv/channels/666c9c60a7efd40008f552f0/colorLogoPNG.png" group-title="Pluto TV",BM&C News
+
+#EXTINF:-1 tvg-id="666c9c60a7efd40008f552f0" tvg-logo="https://images.pluto.tv/channels/666c9c60a7efd40008f552f0/colorLogoPNG.png" group-title="05 • PLUTO TV",BM&C News
 https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
-#EXTINF:-1 tvg-id="619e6614c9d9650007a2b171" tvg-logo="https://images.pluto.tv/channels/619e6614c9d9650007a2b171/colorLogoPNG.png" group-title="Pluto TV",Euronews Português
+
+#EXTINF:-1 tvg-id="619e6614c9d9650007a2b171" tvg-logo="https://images.pluto.tv/channels/619e6614c9d9650007a2b171/colorLogoPNG.png" group-title="05 • PLUTO TV",Euronews Português
 https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8
-#EXTINF:-1 tvg-id="6102e04e9ab1db0007a980a1" tvg-logo="https://images.pluto.tv/channels/6102e04e9ab1db0007a980a1/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Record News
+
+#EXTINF:-1 tvg-id="6102e04e9ab1db0007a980a1" tvg-logo="https://images.pluto.tv/channels/6102e04e9ab1db0007a980a1/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Record News
 https://jmp2.uk/plu-6102e04e9ab1db0007a980a1.m3u8
-#EXTINF:-1 tvg-id="64b9370b409629000802d32b" tvg-logo="https://images.pluto.tv/channels/64b9370b409629000802d32b/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Canal UOL
+
+#EXTINF:-1 tvg-id="64b9370b409629000802d32b" tvg-logo="https://images.pluto.tv/channels/64b9370b409629000802d32b/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Canal UOL
 https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8
-#EXTINF:-1 tvg-id="5f32d2db0af67400077f29c4" tvg-logo="https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/colorLogoPNG_1793741702264.png" group-title="Pluto TV",Pluto TV Esportes
+
+#EXTINF:-1 tvg-id="5f32d2db0af67400077f29c4" tvg-logo="https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/colorLogoPNG_1793741702264.png" group-title="05 • PLUTO TV",Pluto TV Esportes
 https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8
-#EXTINF:-1 tvg-id="68ee7a1c177d2e7dd453b5fa" tvg-logo="https://images.pluto.tv/channels/68ee7a1c177d2e7dd453b5fa/colorLogoPNG_1792165420295.png" group-title="Pluto TV",SportyNet
+
+#EXTINF:-1 tvg-id="68ee7a1c177d2e7dd453b5fa" tvg-logo="https://images.pluto.tv/channels/68ee7a1c177d2e7dd453b5fa/colorLogoPNG_1792165420295.png" group-title="05 • PLUTO TV",SportyNet
 https://jmp2.uk/plu-68ee7a1c177d2e7dd453b5fa.m3u8
-#EXTINF:-1 tvg-id="6888ee858f4a4aa11feb9430" tvg-logo="https://images.pluto.tv/channels/6888ee858f4a4aa11feb9430/colorLogoPNG_1793619761624.png" group-title="Pluto TV",Barça 24H
+
+#EXTINF:-1 tvg-id="6888ee858f4a4aa11feb9430" tvg-logo="https://images.pluto.tv/channels/6888ee858f4a4aa11feb9430/colorLogoPNG_1793619761624.png" group-title="05 • PLUTO TV",Barça 24H
 https://jmp2.uk/plu-6888ee858f4a4aa11feb9430.m3u8
-#EXTINF:-1 tvg-id="66997e8d3a4ad20008e50be9" tvg-logo="https://images.pluto.tv/channels/66997e8d3a4ad20008e50be9/colorLogoPNG_1749841306387.png" group-title="Pluto TV",Fifa+
+
+#EXTINF:-1 tvg-id="66997e8d3a4ad20008e50be9" tvg-logo="https://images.pluto.tv/channels/66997e8d3a4ad20008e50be9/colorLogoPNG_1749841306387.png" group-title="05 • PLUTO TV",Fifa+
 https://jmp2.uk/plu-66997e8d3a4ad20008e50be9.m3u8
-#EXTINF:-1 tvg-id="67813f3162bf016db944c9ab" tvg-logo="https://images.pluto.tv/channels/67813f3162bf016db944c9ab/colorLogoPNG.png" group-title="Pluto TV",Red Bull TV
+
+#EXTINF:-1 tvg-id="67813f3162bf016db944c9ab" tvg-logo="https://images.pluto.tv/channels/67813f3162bf016db944c9ab/colorLogoPNG.png" group-title="05 • PLUTO TV",Red Bull TV
 https://jmp2.uk/plu-67813f3162bf016db944c9ab.m3u8
-#EXTINF:-1 tvg-id="65a6818c7bdc8d0008457b21" tvg-logo="https://images.pluto.tv/channels/65a6818c7bdc8d0008457b21/colorLogoPNG_1746817068891.png" group-title="Pluto TV",RACER Brasil
+
+#EXTINF:-1 tvg-id="65a6818c7bdc8d0008457b21" tvg-logo="https://images.pluto.tv/channels/65a6818c7bdc8d0008457b21/colorLogoPNG_1746817068891.png" group-title="05 • PLUTO TV",RACER Brasil
 https://jmp2.uk/plu-65a6818c7bdc8d0008457b21.m3u8
-#EXTINF:-1 tvg-id="69a20556814d27f4ae630a92" tvg-logo="https://images.pluto.tv/channels/69a20556814d27f4ae630a92/colorLogoPNG_1793732505762.png" group-title="Pluto TV",UFC
+
+#EXTINF:-1 tvg-id="69a20556814d27f4ae630a92" tvg-logo="https://images.pluto.tv/channels/69a20556814d27f4ae630a92/colorLogoPNG_1793732505762.png" group-title="05 • PLUTO TV",UFC
 https://jmp2.uk/plu-69a20556814d27f4ae630a92.m3u8
-#EXTINF:-1 tvg-id="6660b636cb3ea10008429c6a" tvg-logo="https://images.pluto.tv/channels/6660b636cb3ea10008429c6a/colorLogoPNG.png" group-title="Pluto TV",SFT Combat
+
+#EXTINF:-1 tvg-id="6660b636cb3ea10008429c6a" tvg-logo="https://images.pluto.tv/channels/6660b636cb3ea10008429c6a/colorLogoPNG.png" group-title="05 • PLUTO TV",SFT Combat
 https://jmp2.uk/plu-6660b636cb3ea10008429c6a.m3u8
-#EXTINF:-1 tvg-id="64f6180130ab3300083d896b" tvg-logo="https://images.pluto.tv/channels/64f6180130ab3300083d896b/colorLogoPNG.png" group-title="Pluto TV",PFL Mma
+
+#EXTINF:-1 tvg-id="64f6180130ab3300083d896b" tvg-logo="https://images.pluto.tv/channels/64f6180130ab3300083d896b/colorLogoPNG.png" group-title="05 • PLUTO TV",PFL Mma
 https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
-#EXTINF:-1 tvg-id="6a68dc0a75fd5e3828f10b10" tvg-logo="https://images.pluto.tv/channels/6a68dc0a75fd5e3828f10b10/colorLogoPNG_1785257068328.png" group-title="Pluto TV",NFL Channel
+
+#EXTINF:-1 tvg-id="6a68dc0a75fd5e3828f10b10" tvg-logo="https://images.pluto.tv/channels/6a68dc0a75fd5e3828f10b10/colorLogoPNG_1785257068328.png" group-title="05 • PLUTO TV",NFL Channel
 https://jmp2.uk/plu-6a68dc0a75fd5e3828f10b10.m3u8
-#EXTINF:-1 tvg-id="65df71008b24c80008f04281" tvg-logo="https://images.pluto.tv/channels/65df71008b24c80008f04281/colorLogoPNG.png" group-title="Pluto TV",South Park: Coleção Cartman
+
+#EXTINF:-1 tvg-id="65df71008b24c80008f04281" tvg-logo="https://images.pluto.tv/channels/65df71008b24c80008f04281/colorLogoPNG.png" group-title="05 • PLUTO TV",South Park: Coleção Cartman
 https://jmp2.uk/plu-65df71008b24c80008f04281.m3u8
-#EXTINF:-1 tvg-id="65df704366eec8000898e32f" tvg-logo="https://images.pluto.tv/channels/65df704366eec8000898e32f/colorLogoPNG.png" group-title="Pluto TV",South Park: Coleção Kenny
+
+#EXTINF:-1 tvg-id="65df704366eec8000898e32f" tvg-logo="https://images.pluto.tv/channels/65df704366eec8000898e32f/colorLogoPNG.png" group-title="05 • PLUTO TV",South Park: Coleção Kenny
 https://jmp2.uk/plu-65df704366eec8000898e32f.m3u8
-#EXTINF:-1 tvg-id="65df713dec9fda0008b7a81d" tvg-logo="https://images.pluto.tv/channels/65df713dec9fda0008b7a81d/colorLogoPNG.png" group-title="Pluto TV",South Park: Coleção Kyle
+
+#EXTINF:-1 tvg-id="65df713dec9fda0008b7a81d" tvg-logo="https://images.pluto.tv/channels/65df713dec9fda0008b7a81d/colorLogoPNG.png" group-title="05 • PLUTO TV",South Park: Coleção Kyle
 https://jmp2.uk/plu-65df713dec9fda0008b7a81d.m3u8
-#EXTINF:-1 tvg-id="65df70b0f7f0af0008c3b316" tvg-logo="https://images.pluto.tv/channels/65df70b0f7f0af0008c3b316/colorLogoPNG.png" group-title="Pluto TV",South Park: Coleção Stan
+
+#EXTINF:-1 tvg-id="65df70b0f7f0af0008c3b316" tvg-logo="https://images.pluto.tv/channels/65df70b0f7f0af0008c3b316/colorLogoPNG.png" group-title="05 • PLUTO TV",South Park: Coleção Stan
 https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8
-#EXTINF:-1 tvg-id="609ae66b359b270007869ff1" tvg-logo="https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png" group-title="Pluto TV",Comedy Central South Park
+
+#EXTINF:-1 tvg-id="609ae66b359b270007869ff1" tvg-logo="https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png" group-title="05 • PLUTO TV",Comedy Central South Park
 https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8
-#EXTINF:-1 tvg-id="69fca7dd2387729708faa32c" tvg-logo="https://images.pluto.tv/channels/69fca7dd2387729708faa32c/colorLogoPNG_1778514873328.png" group-title="Pluto TV",Mr. Bean
+
+#EXTINF:-1 tvg-id="69fca7dd2387729708faa32c" tvg-logo="https://images.pluto.tv/channels/69fca7dd2387729708faa32c/colorLogoPNG_1778514873328.png" group-title="05 • PLUTO TV",Mr. Bean
 https://jmp2.uk/plu-69fca7dd2387729708faa32c.m3u8
-#EXTINF:-1 tvg-id="5f357e91b18f0b00073583d2" tvg-logo="https://images.pluto.tv/channels/5f357e91b18f0b00073583d2/colorLogoPNG.png" group-title="Pluto TV",Comedy Central Pluto TV
+
+#EXTINF:-1 tvg-id="5f357e91b18f0b00073583d2" tvg-logo="https://images.pluto.tv/channels/5f357e91b18f0b00073583d2/colorLogoPNG.png" group-title="05 • PLUTO TV",Comedy Central Pluto TV
 https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8
-#EXTINF:-1 tvg-id="69440d0611f6c6384ab78306" tvg-logo="https://images.pluto.tv/channels/69440d0611f6c6384ab78306/colorLogoPNG_1769608175167.png" group-title="Pluto TV",Portatv
+
+#EXTINF:-1 tvg-id="69440d0611f6c6384ab78306" tvg-logo="https://images.pluto.tv/channels/69440d0611f6c6384ab78306/colorLogoPNG_1769608175167.png" group-title="05 • PLUTO TV",Portatv
 https://jmp2.uk/plu-69440d0611f6c6384ab78306.m3u8
-#EXTINF:-1 tvg-id="67802a22a5d8215f99dcee30" tvg-logo="https://images.pluto.tv/channels/67802a22a5d8215f99dcee30/colorLogoPNG.png" group-title="Pluto TV",Pegadinhas - Just for Laughs
+
+#EXTINF:-1 tvg-id="67802a22a5d8215f99dcee30" tvg-logo="https://images.pluto.tv/channels/67802a22a5d8215f99dcee30/colorLogoPNG.png" group-title="05 • PLUTO TV",Pegadinhas - Just for Laughs
 https://jmp2.uk/plu-67802a22a5d8215f99dcee30.m3u8
-#EXTINF:-1 tvg-id="5f5141c1605ddf000748eb1b" tvg-logo="https://images.pluto.tv/channels/5f5141c1605ddf000748eb1b/colorLogoPNG.png" group-title="Pluto TV",FailArmy
+
+#EXTINF:-1 tvg-id="5f5141c1605ddf000748eb1b" tvg-logo="https://images.pluto.tv/channels/5f5141c1605ddf000748eb1b/colorLogoPNG.png" group-title="05 • PLUTO TV",FailArmy
 https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8
-#EXTINF:-1 tvg-id="5f515ebac01c0f00080e8439" tvg-logo="https://images.pluto.tv/channels/5f515ebac01c0f00080e8439/colorLogoPNG.png" group-title="Pluto TV",The Pet Collective
+
+#EXTINF:-1 tvg-id="5f515ebac01c0f00080e8439" tvg-logo="https://images.pluto.tv/channels/5f515ebac01c0f00080e8439/colorLogoPNG.png" group-title="05 • PLUTO TV",The Pet Collective
 https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8
-#EXTINF:-1 tvg-id="66a7d0e0cd0d310008448610" tvg-logo="https://images.pluto.tv/channels/66a7d0e0cd0d310008448610/colorLogoPNG_1785430815236.png" group-title="Pluto TV",Salon Line
+
+#EXTINF:-1 tvg-id="66a7d0e0cd0d310008448610" tvg-logo="https://images.pluto.tv/channels/66a7d0e0cd0d310008448610/colorLogoPNG_1785430815236.png" group-title="05 • PLUTO TV",Salon Line
 https://jmp2.uk/plu-66a7d0e0cd0d310008448610.m3u8
-#EXTINF:-1 tvg-id="5f32d432d612e50007e56133" tvg-logo="https://images.pluto.tv/channels/5f32d432d612e50007e56133/colorLogoPNG_1769016717502.png" group-title="Pluto TV",Pluto TV Viagens
+
+#EXTINF:-1 tvg-id="5f32d432d612e50007e56133" tvg-logo="https://images.pluto.tv/channels/5f32d432d612e50007e56133/colorLogoPNG_1769016717502.png" group-title="05 • PLUTO TV",Pluto TV Viagens
 https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8
-#EXTINF:-1 tvg-id="67603668f433320008760af1" tvg-logo="https://images.pluto.tv/channels/67603668f433320008760af1/colorLogoPNG.png" group-title="Pluto TV",Homeful
+
+#EXTINF:-1 tvg-id="67603668f433320008760af1" tvg-logo="https://images.pluto.tv/channels/67603668f433320008760af1/colorLogoPNG.png" group-title="05 • PLUTO TV",Homeful
 https://jmp2.uk/plu-67603668f433320008760af1.m3u8
-#EXTINF:-1 tvg-id="5f1ef23020a5ac0007e5e8ea" tvg-logo="https://images.pluto.tv/channels/5f1ef23020a5ac0007e5e8ea/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Cozinha
+
+#EXTINF:-1 tvg-id="5f1ef23020a5ac0007e5e8ea" tvg-logo="https://images.pluto.tv/channels/5f1ef23020a5ac0007e5e8ea/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Cozinha
 https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8
-#EXTINF:-1 tvg-id="633ee9ba83c08f00076b60a6" tvg-logo="https://images.pluto.tv/channels/633ee9ba83c08f00076b60a6/colorLogoPNG.png" group-title="Pluto TV",Pluto TV KFOOD
+
+#EXTINF:-1 tvg-id="633ee9ba83c08f00076b60a6" tvg-logo="https://images.pluto.tv/channels/633ee9ba83c08f00076b60a6/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV KFOOD
 https://jmp2.uk/plu-633ee9ba83c08f00076b60a6.m3u8
-#EXTINF:-1 tvg-id="5fd1419a3b4f4b000773ba85" tvg-logo="https://images.pluto.tv/channels/5fd1419a3b4f4b000773ba85/colorLogoPNG_1793802487662.png" group-title="Pluto TV",Tastemade Food
+
+#EXTINF:-1 tvg-id="5fd1419a3b4f4b000773ba85" tvg-logo="https://images.pluto.tv/channels/5fd1419a3b4f4b000773ba85/colorLogoPNG_1793802487662.png" group-title="05 • PLUTO TV",Tastemade Food
 https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8
-#EXTINF:-1 tvg-id="68b88821e542386ab0bf5bef" tvg-logo="https://images.pluto.tv/channels/68b88821e542386ab0bf5bef/colorLogoPNG_1759795743690.png" group-title="Pluto TV",Tastemade Casa
+
+#EXTINF:-1 tvg-id="68b88821e542386ab0bf5bef" tvg-logo="https://images.pluto.tv/channels/68b88821e542386ab0bf5bef/colorLogoPNG_1759795743690.png" group-title="05 • PLUTO TV",Tastemade Casa
 https://jmp2.uk/plu-68b88821e542386ab0bf5bef.m3u8
-#EXTINF:-1 tvg-id="68b8875777201ec428d9eaa5" tvg-logo="https://images.pluto.tv/channels/68b8875777201ec428d9eaa5/colorLogoPNG_1759784936254.png" group-title="Pluto TV",Tastemade Viagem
+
+#EXTINF:-1 tvg-id="68b8875777201ec428d9eaa5" tvg-logo="https://images.pluto.tv/channels/68b8875777201ec428d9eaa5/colorLogoPNG_1759784936254.png" group-title="05 • PLUTO TV",Tastemade Viagem
 https://jmp2.uk/plu-68b8875777201ec428d9eaa5.m3u8
-#EXTINF:-1 tvg-id="61099df8cee03b00074b2ecf" tvg-logo="https://images.pluto.tv/channels/61099df8cee03b00074b2ecf/colorLogoPNG.png" group-title="Pluto TV",O Encantador de Cães
+
+#EXTINF:-1 tvg-id="61099df8cee03b00074b2ecf" tvg-logo="https://images.pluto.tv/channels/61099df8cee03b00074b2ecf/colorLogoPNG.png" group-title="05 • PLUTO TV",O Encantador de Cães
 https://jmp2.uk/plu-61099df8cee03b00074b2ecf.m3u8
-#EXTINF:-1 tvg-id="5f12136385bccc00070142ed" tvg-logo="https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1785430875394.png" group-title="Pluto TV",Pluto TV Anime
+
+#EXTINF:-1 tvg-id="5f12136385bccc00070142ed" tvg-logo="https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1785430875394.png" group-title="05 • PLUTO TV",Pluto TV Anime
 https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8
-#EXTINF:-1 tvg-id="604b79c558393100078faeef" tvg-logo="https://images.pluto.tv/channels/604b79c558393100078faeef/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Anime Ação
+
+#EXTINF:-1 tvg-id="604b79c558393100078faeef" tvg-logo="https://images.pluto.tv/channels/604b79c558393100078faeef/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Anime Ação
 https://jmp2.uk/plu-604b79c558393100078faeef.m3u8
-#EXTINF:-1 tvg-id="687007a8ee4155e89a8f6d67" tvg-logo="https://images.pluto.tv/channels/687007a8ee4155e89a8f6d67/colorLogoPNG_1752174174089.png" group-title="Pluto TV",Pokémon
+
+#EXTINF:-1 tvg-id="687007a8ee4155e89a8f6d67" tvg-logo="https://images.pluto.tv/channels/687007a8ee4155e89a8f6d67/colorLogoPNG_1752174174089.png" group-title="05 • PLUTO TV",Pokémon
 https://jmp2.uk/plu-687007a8ee4155e89a8f6d67.m3u8
-#EXTINF:-1 tvg-id="5f6df5a173d7340007c559f7" tvg-logo="https://images.pluto.tv/channels/5f6df5a173d7340007c559f7/colorLogoPNG.png" group-title="Pluto TV",Naruto
+
+#EXTINF:-1 tvg-id="5f6df5a173d7340007c559f7" tvg-logo="https://images.pluto.tv/channels/5f6df5a173d7340007c559f7/colorLogoPNG.png" group-title="05 • PLUTO TV",Naruto
 https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8
-#EXTINF:-1 tvg-id="64c92f965580090008084968" tvg-logo="https://images.pluto.tv/channels/64c92f965580090008084968/colorLogoPNG_1785430970647.png" group-title="Pluto TV",Naruto Shippuden
+
+#EXTINF:-1 tvg-id="64c92f965580090008084968" tvg-logo="https://images.pluto.tv/channels/64c92f965580090008084968/colorLogoPNG_1785430970647.png" group-title="05 • PLUTO TV",Naruto Shippuden
 https://jmp2.uk/plu-64c92f965580090008084968.m3u8
-#EXTINF:-1 tvg-id="656f389c3944b60008e5bdab" tvg-logo="https://images.pluto.tv/channels/656f389c3944b60008e5bdab/colorLogoPNG.png" group-title="Pluto TV",Boruto: Naruto Next Generations
+
+#EXTINF:-1 tvg-id="656f389c3944b60008e5bdab" tvg-logo="https://images.pluto.tv/channels/656f389c3944b60008e5bdab/colorLogoPNG.png" group-title="05 • PLUTO TV",Boruto: Naruto Next Generations
 https://jmp2.uk/plu-656f389c3944b60008e5bdab.m3u8
-#EXTINF:-1 tvg-id="65d9167818036500080e8780" tvg-logo="https://images.pluto.tv/channels/65d9167818036500080e8780/colorLogoPNG.png" group-title="Pluto TV",Hunter x Hunter
+
+#EXTINF:-1 tvg-id="65d9167818036500080e8780" tvg-logo="https://images.pluto.tv/channels/65d9167818036500080e8780/colorLogoPNG.png" group-title="05 • PLUTO TV",Hunter x Hunter
 https://jmp2.uk/plu-65d9167818036500080e8780.m3u8
-#EXTINF:-1 tvg-id="625464a945b6a200079257d1" tvg-logo="https://images.pluto.tv/channels/625464a945b6a200079257d1/colorLogoPNG.png" group-title="Pluto TV",Death Note
+
+#EXTINF:-1 tvg-id="625464a945b6a200079257d1" tvg-logo="https://images.pluto.tv/channels/625464a945b6a200079257d1/colorLogoPNG.png" group-title="05 • PLUTO TV",Death Note
 https://jmp2.uk/plu-625464a945b6a200079257d1.m3u8
-#EXTINF:-1 tvg-id="66c7982f6838ee00085f0d24" tvg-logo="https://images.pluto.tv/channels/66c7982f6838ee00085f0d24/colorLogoPNG.png" group-title="Pluto TV",JoJo's Bizarre Adventure
+
+#EXTINF:-1 tvg-id="66c7982f6838ee00085f0d24" tvg-logo="https://images.pluto.tv/channels/66c7982f6838ee00085f0d24/colorLogoPNG.png" group-title="05 • PLUTO TV",JoJo's Bizarre Adventure
 https://jmp2.uk/plu-66c7982f6838ee00085f0d24.m3u8
-#EXTINF:-1 tvg-id="63988c2750108d00072e2686" tvg-logo="https://images.pluto.tv/channels/63988c2750108d00072e2686/colorLogoPNG.png" group-title="Pluto TV",Super Onze
+
+#EXTINF:-1 tvg-id="63988c2750108d00072e2686" tvg-logo="https://images.pluto.tv/channels/63988c2750108d00072e2686/colorLogoPNG.png" group-title="05 • PLUTO TV",Super Onze
 https://jmp2.uk/plu-63988c2750108d00072e2686.m3u8
-#EXTINF:-1 tvg-id="63988a50be012600070f5db3" tvg-logo="https://images.pluto.tv/channels/63988a50be012600070f5db3/colorLogoPNG.png" group-title="Pluto TV",Yu-Gi-Oh
+
+#EXTINF:-1 tvg-id="63988a50be012600070f5db3" tvg-logo="https://images.pluto.tv/channels/63988a50be012600070f5db3/colorLogoPNG.png" group-title="05 • PLUTO TV",Yu-Gi-Oh
 https://jmp2.uk/plu-63988a50be012600070f5db3.m3u8
-#EXTINF:-1 tvg-id="633dc392e0282400071b0d39" tvg-logo="https://images.pluto.tv/channels/633dc392e0282400071b0d39/colorLogoPNG.png" group-title="Pluto TV",Beyblade
+
+#EXTINF:-1 tvg-id="633dc392e0282400071b0d39" tvg-logo="https://images.pluto.tv/channels/633dc392e0282400071b0d39/colorLogoPNG.png" group-title="05 • PLUTO TV",Beyblade
 https://jmp2.uk/plu-633dc392e0282400071b0d39.m3u8
-#EXTINF:-1 tvg-id="66b26681d2d50d00083abe8b" tvg-logo="https://images.pluto.tv/channels/66b26681d2d50d00083abe8b/colorLogoPNG.png" group-title="Pluto TV",Inuyasha
+
+#EXTINF:-1 tvg-id="66b26681d2d50d00083abe8b" tvg-logo="https://images.pluto.tv/channels/66b26681d2d50d00083abe8b/colorLogoPNG.png" group-title="05 • PLUTO TV",Inuyasha
 https://jmp2.uk/plu-66b26681d2d50d00083abe8b.m3u8
-#EXTINF:-1 tvg-id="624b1c8d4321e200073ee421" tvg-logo="https://images.pluto.tv/channels/624b1c8d4321e200073ee421/colorLogoPNG.png" group-title="Pluto TV",One Piece
+
+#EXTINF:-1 tvg-id="624b1c8d4321e200073ee421" tvg-logo="https://images.pluto.tv/channels/624b1c8d4321e200073ee421/colorLogoPNG.png" group-title="05 • PLUTO TV",One Piece
 https://jmp2.uk/plu-624b1c8d4321e200073ee421.m3u8
-#EXTINF:-1 tvg-id="5f997e44949bc70007a6941e" tvg-logo="https://images.pluto.tv/channels/5f997e44949bc70007a6941e/colorLogoPNG_1786485992908.png" group-title="Pluto TV",Turma da Mônica
+
+#EXTINF:-1 tvg-id="5f997e44949bc70007a6941e" tvg-logo="https://images.pluto.tv/channels/5f997e44949bc70007a6941e/colorLogoPNG_1786485992908.png" group-title="05 • PLUTO TV",Turma da Mônica
 https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8
-#EXTINF:-1 tvg-id="63221bafdc6e110007b50270" tvg-logo="https://images.pluto.tv/channels/63221bafdc6e110007b50270/colorLogoPNG.png" group-title="Pluto TV",Oggy e as Baratas Tontas
+
+#EXTINF:-1 tvg-id="63221bafdc6e110007b50270" tvg-logo="https://images.pluto.tv/channels/63221bafdc6e110007b50270/colorLogoPNG.png" group-title="05 • PLUTO TV",Oggy e as Baratas Tontas
 https://jmp2.uk/plu-63221bafdc6e110007b50270.m3u8
-#EXTINF:-1 tvg-id="63eba189c111bc0008ff59c5" tvg-logo="https://images.pluto.tv/channels/63eba189c111bc0008ff59c5/colorLogoPNG.png" group-title="Pluto TV",Moranguinho
+
+#EXTINF:-1 tvg-id="63eba189c111bc0008ff59c5" tvg-logo="https://images.pluto.tv/channels/63eba189c111bc0008ff59c5/colorLogoPNG.png" group-title="05 • PLUTO TV",Moranguinho
 https://jmp2.uk/plu-63eba189c111bc0008ff59c5.m3u8
-#EXTINF:-1 tvg-id="62d969fd8451a30007f0fd94" tvg-logo="https://images.pluto.tv/channels/62d969fd8451a30007f0fd94/colorLogoPNG.png" group-title="Pluto TV",Cocoricó
+
+#EXTINF:-1 tvg-id="62d969fd8451a30007f0fd94" tvg-logo="https://images.pluto.tv/channels/62d969fd8451a30007f0fd94/colorLogoPNG.png" group-title="05 • PLUTO TV",Cocoricó
 https://jmp2.uk/plu-62d969fd8451a30007f0fd94.m3u8
-#EXTINF:-1 tvg-id="62545c0b002f4b0007688b61" tvg-logo="https://images.pluto.tv/channels/62545c0b002f4b0007688b61/colorLogoPNG.png" group-title="Pluto TV",Bob Esponja Calça Quadrada
+
+#EXTINF:-1 tvg-id="62545c0b002f4b0007688b61" tvg-logo="https://images.pluto.tv/channels/62545c0b002f4b0007688b61/colorLogoPNG.png" group-title="05 • PLUTO TV",Bob Esponja Calça Quadrada
 https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
-#EXTINF:-1 tvg-id="63221e41af69b500076f84e7" tvg-logo="https://images.pluto.tv/channels/63221e41af69b500076f84e7/colorLogoPNG.png" group-title="Pluto TV",Os Padrinhos Mágicos
+
+#EXTINF:-1 tvg-id="63221e41af69b500076f84e7" tvg-logo="https://images.pluto.tv/channels/63221e41af69b500076f84e7/colorLogoPNG.png" group-title="05 • PLUTO TV",Os Padrinhos Mágicos
 https://jmp2.uk/plu-63221e41af69b500076f84e7.m3u8
-#EXTINF:-1 tvg-id="63dd5c904e83e700088fb68a" tvg-logo="https://images.pluto.tv/channels/63dd5c904e83e700088fb68a/colorLogoPNG_1768926936698.png" group-title="Pluto TV",As Tartarugas Ninja
+
+#EXTINF:-1 tvg-id="63dd5c904e83e700088fb68a" tvg-logo="https://images.pluto.tv/channels/63dd5c904e83e700088fb68a/colorLogoPNG_1768926936698.png" group-title="05 • PLUTO TV",As Tartarugas Ninja
 https://jmp2.uk/plu-63dd5c904e83e700088fb68a.m3u8
-#EXTINF:-1 tvg-id="66b4e477d512590008ca6849" tvg-logo="https://images.pluto.tv/channels/66b4e477d512590008ca6849/colorLogoPNG.png" group-title="Pluto TV",Hey Arnold!
+
+#EXTINF:-1 tvg-id="66b4e477d512590008ca6849" tvg-logo="https://images.pluto.tv/channels/66b4e477d512590008ca6849/colorLogoPNG.png" group-title="05 • PLUTO TV",Hey Arnold!
 https://jmp2.uk/plu-66b4e477d512590008ca6849.m3u8
-#EXTINF:-1 tvg-id="656e28dd57fe4a0008819c3d" tvg-logo="https://images.pluto.tv/channels/656e28dd57fe4a0008819c3d/colorLogoPNG.png" group-title="Pluto TV",Dora, A Aventureira
+
+#EXTINF:-1 tvg-id="656e28dd57fe4a0008819c3d" tvg-logo="https://images.pluto.tv/channels/656e28dd57fe4a0008819c3d/colorLogoPNG.png" group-title="05 • PLUTO TV",Dora, A Aventureira
 https://jmp2.uk/plu-656e28dd57fe4a0008819c3d.m3u8
-#EXTINF:-1 tvg-id="5ffcc5130fd98c0007f2e216" tvg-logo="https://images.pluto.tv/channels/5ffcc5130fd98c0007f2e216/colorLogoPNG.png" group-title="Pluto TV",Kenan & Kel
+
+#EXTINF:-1 tvg-id="5ffcc5130fd98c0007f2e216" tvg-logo="https://images.pluto.tv/channels/5ffcc5130fd98c0007f2e216/colorLogoPNG.png" group-title="05 • PLUTO TV",Kenan & Kel
 https://jmp2.uk/plu-5ffcc5130fd98c0007f2e216.m3u8
-#EXTINF:-1 tvg-id="5f120e94a5714d00074576a1" tvg-logo="https://images.pluto.tv/channels/5f120e94a5714d00074576a1/colorLogoPNG_1785430162956.png" group-title="Pluto TV",Pluto TV Cine Sucessos
+
+#EXTINF:-1 tvg-id="5f120e94a5714d00074576a1" tvg-logo="https://images.pluto.tv/channels/5f120e94a5714d00074576a1/colorLogoPNG_1785430162956.png" group-title="05 • PLUTO TV",Pluto TV Cine Sucessos
 https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8
-#EXTINF:-1 tvg-id="5f120f41b7d403000783a6d6" tvg-logo="https://images.pluto.tv/channels/5f120f41b7d403000783a6d6/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Filmes Ação
+
+#EXTINF:-1 tvg-id="5f120f41b7d403000783a6d6" tvg-logo="https://images.pluto.tv/channels/5f120f41b7d403000783a6d6/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Filmes Ação
 https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8
-#EXTINF:-1 tvg-id="5f12111c9e6c2c00078ef3bb" tvg-logo="https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Cine Terror
+
+#EXTINF:-1 tvg-id="5f12111c9e6c2c00078ef3bb" tvg-logo="https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Cine Terror
 https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
-#EXTINF:-1 tvg-id="5f171d3442a0500007362f22" tvg-logo="https://images.pluto.tv/channels/5f171d3442a0500007362f22/colorLogoPNG.png" group-title="Pluto TV",Filmes Suspense
+
+#EXTINF:-1 tvg-id="5f171d3442a0500007362f22" tvg-logo="https://images.pluto.tv/channels/5f171d3442a0500007362f22/colorLogoPNG.png" group-title="05 • PLUTO TV",Filmes Suspense
 https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8
-#EXTINF:-1 tvg-id="6479ff764f5ba5000878dfe2" tvg-logo="https://images.pluto.tv/channels/6479ff764f5ba5000878dfe2/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Cine Crime
+
+#EXTINF:-1 tvg-id="6479ff764f5ba5000878dfe2" tvg-logo="https://images.pluto.tv/channels/6479ff764f5ba5000878dfe2/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Cine Crime
 https://jmp2.uk/plu-6479ff764f5ba5000878dfe2.m3u8
-#EXTINF:-1 tvg-id="6806d62369aec5b19cd628c0" tvg-logo="https://images.pluto.tv/channels/6806d62369aec5b19cd628c0/colorLogoPNG_1746817781806.png" group-title="Pluto TV",Pluto TV Filmes de Luta
+
+#EXTINF:-1 tvg-id="6806d62369aec5b19cd628c0" tvg-logo="https://images.pluto.tv/channels/6806d62369aec5b19cd628c0/colorLogoPNG_1746817781806.png" group-title="05 • PLUTO TV",Pluto TV Filmes de Luta
 https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8
-#EXTINF:-1 tvg-id="5f12101f0b12f00007844c7c" tvg-logo="https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png" group-title="Pluto TV",Pluto TV Cine Comédia
+
+#EXTINF:-1 tvg-id="5f12101f0b12f00007844c7c" tvg-logo="https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png" group-title="05 • PLUTO TV",Pluto TV Cine Comédia
 https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8
-#EXTINF:-1 tvg-id="62545ed3dab4380007582f7c" tvg-logo="https://images.pluto.tv/channels/62545ed3dab4380007582f7c/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Cine Comédia Romântica
+
+#EXTINF:-1 tvg-id="62545ed3dab4380007582f7c" tvg-logo="https://images.pluto.tv/channels/62545ed3dab4380007582f7c/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Cine Comédia Romântica
 https://jmp2.uk/plu-62545ed3dab4380007582f7c.m3u8
-#EXTINF:-1 tvg-id="5f171f988ab9780007fa95ea" tvg-logo="https://images.pluto.tv/channels/5f171f988ab9780007fa95ea/colorLogoPNG_1771344977802.png" group-title="Pluto TV",Pluto TV Cine Romance
+
+#EXTINF:-1 tvg-id="5f171f988ab9780007fa95ea" tvg-logo="https://images.pluto.tv/channels/5f171f988ab9780007fa95ea/colorLogoPNG_1771344977802.png" group-title="05 • PLUTO TV",Pluto TV Cine Romance
 https://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8
-#EXTINF:-1 tvg-id="5f1210d14ae1f80007bafb1d" tvg-logo="https://images.pluto.tv/channels/5f1210d14ae1f80007bafb1d/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Cine Drama
+
+#EXTINF:-1 tvg-id="5f1210d14ae1f80007bafb1d" tvg-logo="https://images.pluto.tv/channels/5f1210d14ae1f80007bafb1d/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Cine Drama
 https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8
-#EXTINF:-1 tvg-id="5fa1612a669ba0000702017b" tvg-logo="https://images.pluto.tv/channels/5fa1612a669ba0000702017b/colorLogoPNG_1733440556804.png" group-title="Pluto TV",Pluto TV Cine Clássicos
+
+#EXTINF:-1 tvg-id="5fa1612a669ba0000702017b" tvg-logo="https://images.pluto.tv/channels/5fa1612a669ba0000702017b/colorLogoPNG_1733440556804.png" group-title="05 • PLUTO TV",Pluto TV Cine Clássicos
 https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8
-#EXTINF:-1 tvg-id="6a5520365badf45d3088b8d8" tvg-logo="https://images.pluto.tv/channels/6a5520365badf45d3088b8d8/colorLogoPNG_1786111209357.png" group-title="Pluto TV",Pluto TV Cine Trapalhões
+
+#EXTINF:-1 tvg-id="6a5520365badf45d3088b8d8" tvg-logo="https://images.pluto.tv/channels/6a5520365badf45d3088b8d8/colorLogoPNG_1786111209357.png" group-title="05 • PLUTO TV",Pluto TV Cine Trapalhões
 https://jmp2.uk/plu-6a5520365badf45d3088b8d8.m3u8
-#EXTINF:-1 tvg-id="66c79a4262e5510008ff68a5" tvg-logo="https://images.pluto.tv/channels/66c79a4262e5510008ff68a5/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Filmes Aventura
+
+#EXTINF:-1 tvg-id="66c79a4262e5510008ff68a5" tvg-logo="https://images.pluto.tv/channels/66c79a4262e5510008ff68a5/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Filmes Aventura
 https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8
-#EXTINF:-1 tvg-id="5f171f032cd22e0007f17f3d" tvg-logo="https://images.pluto.tv/channels/5f171f032cd22e0007f17f3d/colorLogoPNG_1788969213886.png" group-title="Pluto TV",Pluto TV Cine Família
+
+#EXTINF:-1 tvg-id="5f171f032cd22e0007f17f3d" tvg-logo="https://images.pluto.tv/channels/5f171f032cd22e0007f17f3d/colorLogoPNG_1788969213886.png" group-title="05 • PLUTO TV",Pluto TV Cine Família
 https://jmp2.uk/plu-5f171f032cd22e0007f17f3d.m3u8
-#EXTINF:-1 tvg-id="5fa991b1f09e020007e78626" tvg-logo="https://images.pluto.tv/channels/5fa991b1f09e020007e78626/colorLogoPNG_1748874366972.png" group-title="Pluto TV",Pluto TV Cine Inspiração
+
+#EXTINF:-1 tvg-id="5fa991b1f09e020007e78626" tvg-logo="https://images.pluto.tv/channels/5fa991b1f09e020007e78626/colorLogoPNG_1748874366972.png" group-title="05 • PLUTO TV",Pluto TV Cine Inspiração
 https://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8
-#EXTINF:-1 tvg-id="5f5a545d0dbf7f0007c09408" tvg-logo="https://images.pluto.tv/channels/5f5a545d0dbf7f0007c09408/colorLogoPNG_1732044719987.png" group-title="Pluto TV",Pluto TV Filmes Nacionais
+
+#EXTINF:-1 tvg-id="5f5a545d0dbf7f0007c09408" tvg-logo="https://images.pluto.tv/channels/5f5a545d0dbf7f0007c09408/colorLogoPNG_1732044719987.png" group-title="05 • PLUTO TV",Pluto TV Filmes Nacionais
 https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8
-#EXTINF:-1 tvg-id="663b9de4f999220008230fa8" tvg-logo="https://images.pluto.tv/channels/663b9de4f999220008230fa8/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Netmovies
+
+#EXTINF:-1 tvg-id="663b9de4f999220008230fa8" tvg-logo="https://images.pluto.tv/channels/663b9de4f999220008230fa8/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Netmovies
 https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8
-#EXTINF:-1 tvg-id="633dcebd80386500074a2461" tvg-logo="https://images.pluto.tv/channels/633dcebd80386500074a2461/colorLogoPNG.png" group-title="Pluto TV",Filmelier TV
+
+#EXTINF:-1 tvg-id="633dcebd80386500074a2461" tvg-logo="https://images.pluto.tv/channels/633dcebd80386500074a2461/colorLogoPNG.png" group-title="05 • PLUTO TV",Filmelier TV
 https://jmp2.uk/plu-633dcebd80386500074a2461.m3u8
-#EXTINF:-1 tvg-id="6a281c0302b6c1c00a1fe570" tvg-logo="https://images.pluto.tv/channels/6a281c0302b6c1c00a1fe570/colorLogoPNG_1784227728470.png" group-title="Pluto TV",MovieSphere by Lionsgate
+
+#EXTINF:-1 tvg-id="6a281c0302b6c1c00a1fe570" tvg-logo="https://images.pluto.tv/channels/6a281c0302b6c1c00a1fe570/colorLogoPNG_1784227728470.png" group-title="05 • PLUTO TV",MovieSphere by Lionsgate
 https://jmp2.uk/plu-6a281c0302b6c1c00a1fe570.m3u8
-#EXTINF:-1 tvg-id="678aa104680721c77c506746" tvg-logo="https://images.pluto.tv/channels/678aa104680721c77c506746/colorLogoPNG.png" group-title="Pluto TV",The Walking Dead by AMC
+
+#EXTINF:-1 tvg-id="678aa104680721c77c506746" tvg-logo="https://images.pluto.tv/channels/678aa104680721c77c506746/colorLogoPNG.png" group-title="05 • PLUTO TV",The Walking Dead by AMC
 https://jmp2.uk/plu-678aa104680721c77c506746.m3u8
-#EXTINF:-1 tvg-id="6a5520691a435d3dfcda8340" tvg-logo="https://images.pluto.tv/channels/6a5520691a435d3dfcda8340/colorLogoPNG_1785340570646.png" group-title="Pluto TV",O Rei do Bairro
+
+#EXTINF:-1 tvg-id="6a5520691a435d3dfcda8340" tvg-logo="https://images.pluto.tv/channels/6a5520691a435d3dfcda8340/colorLogoPNG_1785340570646.png" group-title="05 • PLUTO TV",O Rei do Bairro
 https://jmp2.uk/plu-6a5520691a435d3dfcda8340.m3u8
-#EXTINF:-1 tvg-id="5f1212ad1728050007a523b8" tvg-logo="https://images.pluto.tv/channels/5f1212ad1728050007a523b8/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Retrô
+
+#EXTINF:-1 tvg-id="5f1212ad1728050007a523b8" tvg-logo="https://images.pluto.tv/channels/5f1212ad1728050007a523b8/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Retrô
 https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8
-#EXTINF:-1 tvg-id="6647c0b91050b60008390de4" tvg-logo="https://images.pluto.tv/channels/6647c0b91050b60008390de4/colorLogoPNG_1772461335237.png" group-title="Pluto TV",Sony One Shark Tank Brasil
+
+#EXTINF:-1 tvg-id="6647c0b91050b60008390de4" tvg-logo="https://images.pluto.tv/channels/6647c0b91050b60008390de4/colorLogoPNG_1772461335237.png" group-title="05 • PLUTO TV",Sony One Shark Tank Brasil
 https://jmp2.uk/plu-6647c0b91050b60008390de4.m3u8
-#EXTINF:-1 tvg-id="5f1212fb81e85c00077ae9ef" tvg-logo="https://images.pluto.tv/channels/5f1212fb81e85c00077ae9ef/colorLogoPNG_1759263027326.png" group-title="Pluto TV",MTV Pluto TV
+
+#EXTINF:-1 tvg-id="5f1212fb81e85c00077ae9ef" tvg-logo="https://images.pluto.tv/channels/5f1212fb81e85c00077ae9ef/colorLogoPNG_1759263027326.png" group-title="05 • PLUTO TV",MTV Pluto TV
 https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8
-#EXTINF:-1 tvg-id="6851bdfc9ac48fde5e07f5ae" tvg-logo="https://images.pluto.tv/channels/6851bdfc9ac48fde5e07f5ae/colorLogoPNG_1783347653051.png" group-title="Pluto TV",MTV Reality
+
+#EXTINF:-1 tvg-id="6851bdfc9ac48fde5e07f5ae" tvg-logo="https://images.pluto.tv/channels/6851bdfc9ac48fde5e07f5ae/colorLogoPNG_1783347653051.png" group-title="05 • PLUTO TV",MTV Reality
 https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8
-#EXTINF:-1 tvg-id="6851bb3426beced4f2f67ee6" tvg-logo="https://images.pluto.tv/channels/6851bb3426beced4f2f67ee6/colorLogoPNG_1783961564202.png" group-title="Pluto TV",MTV Ink Master
+
+#EXTINF:-1 tvg-id="6851bb3426beced4f2f67ee6" tvg-logo="https://images.pluto.tv/channels/6851bb3426beced4f2f67ee6/colorLogoPNG_1783961564202.png" group-title="05 • PLUTO TV",MTV Ink Master
 https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8
-#EXTINF:-1 tvg-id="645111f1d8436e00081bb2bd" tvg-logo="https://images.pluto.tv/channels/645111f1d8436e00081bb2bd/colorLogoPNG.png" group-title="Pluto TV",MTV Drag
+
+#EXTINF:-1 tvg-id="645111f1d8436e00081bb2bd" tvg-logo="https://images.pluto.tv/channels/645111f1d8436e00081bb2bd/colorLogoPNG.png" group-title="05 • PLUTO TV",MTV Drag
 https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8
-#EXTINF:-1 tvg-id="625463563b8ddc0007134aeb" tvg-logo="https://images.pluto.tv/channels/625463563b8ddc0007134aeb/colorLogoPNG.png" group-title="Pluto TV",MTV Shore
+
+#EXTINF:-1 tvg-id="625463563b8ddc0007134aeb" tvg-logo="https://images.pluto.tv/channels/625463563b8ddc0007134aeb/colorLogoPNG.png" group-title="05 • PLUTO TV",MTV Shore
 https://jmp2.uk/plu-625463563b8ddc0007134aeb.m3u8
-#EXTINF:-1 tvg-id="61a528267e1b8b0007357920" tvg-logo="https://images.pluto.tv/channels/61a528267e1b8b0007357920/colorLogoPNG.png" group-title="Pluto TV",MTV Com o Ex
+
+#EXTINF:-1 tvg-id="61a528267e1b8b0007357920" tvg-logo="https://images.pluto.tv/channels/61a528267e1b8b0007357920/colorLogoPNG.png" group-title="05 • PLUTO TV",MTV Com o Ex
 https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8
-#EXTINF:-1 tvg-id="620fdc7d8a36fc000710e3ba" tvg-logo="https://images.pluto.tv/channels/620fdc7d8a36fc000710e3ba/colorLogoPNG.png" group-title="Pluto TV",MTV Jovens e Mães
+
+#EXTINF:-1 tvg-id="620fdc7d8a36fc000710e3ba" tvg-logo="https://images.pluto.tv/channels/620fdc7d8a36fc000710e3ba/colorLogoPNG.png" group-title="05 • PLUTO TV",MTV Jovens e Mães
 https://jmp2.uk/plu-620fdc7d8a36fc000710e3ba.m3u8
-#EXTINF:-1 tvg-id="626c2a3502d84a0007cec817" tvg-logo="https://images.pluto.tv/channels/626c2a3502d84a0007cec817/colorLogoPNG.png" group-title="Pluto TV",MTV Catfish
+
+#EXTINF:-1 tvg-id="626c2a3502d84a0007cec817" tvg-logo="https://images.pluto.tv/channels/626c2a3502d84a0007cec817/colorLogoPNG.png" group-title="05 • PLUTO TV",MTV Catfish
 https://jmp2.uk/plu-626c2a3502d84a0007cec817.m3u8
-#EXTINF:-1 tvg-id="5f6108d8cc331900075e98e4" tvg-logo="https://images.pluto.tv/channels/5f6108d8cc331900075e98e4/colorLogoPNG.png" group-title="Pluto TV",MTV Are you the One?
+
+#EXTINF:-1 tvg-id="5f6108d8cc331900075e98e4" tvg-logo="https://images.pluto.tv/channels/5f6108d8cc331900075e98e4/colorLogoPNG.png" group-title="05 • PLUTO TV",MTV Are you the One?
 https://jmp2.uk/plu-5f6108d8cc331900075e98e4.m3u8
-#EXTINF:-1 tvg-id="66a01e07d2d50d0008100d6a" tvg-logo="https://images.pluto.tv/channels/66a01e07d2d50d0008100d6a/colorLogoPNG.png" group-title="Pluto TV",MTV Rocks
+
+#EXTINF:-1 tvg-id="66a01e07d2d50d0008100d6a" tvg-logo="https://images.pluto.tv/channels/66a01e07d2d50d0008100d6a/colorLogoPNG.png" group-title="05 • PLUTO TV",MTV Rocks
 https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8
-#EXTINF:-1 tvg-id="66a01dcb8561260008b0a41d" tvg-logo="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png" group-title="Pluto TV",MTV Classic
+
+#EXTINF:-1 tvg-id="66a01dcb8561260008b0a41d" tvg-logo="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png" group-title="05 • PLUTO TV",MTV Classic
 https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8
-#EXTINF:-1 tvg-id="6047fbdbbb776a0007e7f2ff" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png" group-title="Pluto TV",MTV Biggest Pop
+
+#EXTINF:-1 tvg-id="6047fbdbbb776a0007e7f2ff" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png" group-title="05 • PLUTO TV",MTV Biggest Pop
 https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8
-#EXTINF:-1 tvg-id="63dac32bda711800088a2ba3" tvg-logo="https://images.pluto.tv/channels/63dac32bda711800088a2ba3/colorLogoPNG_1758347017431.png" group-title="Pluto TV",TikTok Radio Brasil
+
+#EXTINF:-1 tvg-id="63dac32bda711800088a2ba3" tvg-logo="https://images.pluto.tv/channels/63dac32bda711800088a2ba3/colorLogoPNG_1758347017431.png" group-title="05 • PLUTO TV",TikTok Radio Brasil
 https://jmp2.uk/plu-63dac32bda711800088a2ba3.m3u8
-#EXTINF:-1 tvg-id="6a74c036a311e7c50e8c1ba6" tvg-logo="https://images.pluto.tv/channels/6a74c036a311e7c50e8c1ba6/colorLogoPNG_1789402467394.png" group-title="Pluto TV",Stingray Hits Brasileiros
+
+#EXTINF:-1 tvg-id="6a74c036a311e7c50e8c1ba6" tvg-logo="https://images.pluto.tv/channels/6a74c036a311e7c50e8c1ba6/colorLogoPNG_1789402467394.png" group-title="05 • PLUTO TV",Stingray Hits Brasileiros
 https://jmp2.uk/plu-6a74c036a311e7c50e8c1ba6.m3u8
-#EXTINF:-1 tvg-id="620d1512c7986a0007220213" tvg-logo="https://images.pluto.tv/channels/620d1512c7986a0007220213/colorLogoPNG.png" group-title="Pluto TV",Assombrações
+
+#EXTINF:-1 tvg-id="620d1512c7986a0007220213" tvg-logo="https://images.pluto.tv/channels/620d1512c7986a0007220213/colorLogoPNG.png" group-title="05 • PLUTO TV",Assombrações
 https://jmp2.uk/plu-620d1512c7986a0007220213.m3u8
-#EXTINF:-1 tvg-id="656e2a10954b020008ed167c" tvg-logo="https://images.pluto.tv/channels/656e2a10954b020008ed167c/colorLogoPNG_1732041732595.png" group-title="Pluto TV",Caçadores de Óvnis
+
+#EXTINF:-1 tvg-id="656e2a10954b020008ed167c" tvg-logo="https://images.pluto.tv/channels/656e2a10954b020008ed167c/colorLogoPNG_1732041732595.png" group-title="05 • PLUTO TV",Caçadores de Óvnis
 https://jmp2.uk/plu-656e2a10954b020008ed167c.m3u8
-#EXTINF:-1 tvg-id="620d12a82e8ac50007c269c3" tvg-logo="https://images.pluto.tv/channels/620d12a82e8ac50007c269c3/colorLogoPNG.png" group-title="Pluto TV",Os Arquivos do FBI
+
+#EXTINF:-1 tvg-id="620d12a82e8ac50007c269c3" tvg-logo="https://images.pluto.tv/channels/620d12a82e8ac50007c269c3/colorLogoPNG.png" group-title="05 • PLUTO TV",Os Arquivos do FBI
 https://jmp2.uk/plu-620d12a82e8ac50007c269c3.m3u8
-#EXTINF:-1 tvg-id="62e010e6cd663f0007e57dc8" tvg-logo="https://images.pluto.tv/channels/62e010e6cd663f0007e57dc8/colorLogoPNG.png" group-title="Pluto TV",TV Cultura
+
+#EXTINF:-1 tvg-id="62e010e6cd663f0007e57dc8" tvg-logo="https://images.pluto.tv/channels/62e010e6cd663f0007e57dc8/colorLogoPNG.png" group-title="05 • PLUTO TV",TV Cultura
 https://jmp2.uk/plu-62e010e6cd663f0007e57dc8.m3u8
-#EXTINF:-1 tvg-id="63eba66da8b2270008436b10" tvg-logo="https://images.pluto.tv/channels/63eba66da8b2270008436b10/colorLogoPNG.png" group-title="Pluto TV",World Poker Tour
+
+#EXTINF:-1 tvg-id="63eba66da8b2270008436b10" tvg-logo="https://images.pluto.tv/channels/63eba66da8b2270008436b10/colorLogoPNG.png" group-title="05 • PLUTO TV",World Poker Tour
 https://jmp2.uk/plu-63eba66da8b2270008436b10.m3u8
-#EXTINF:-1 tvg-id="6932decb96b4427d18426909" tvg-logo="https://images.pluto.tv/channels/6932decb96b4427d18426909/colorLogoPNG_1785419506850.png" group-title="Pluto TV",Caras TV
+
+#EXTINF:-1 tvg-id="6932decb96b4427d18426909" tvg-logo="https://images.pluto.tv/channels/6932decb96b4427d18426909/colorLogoPNG_1785419506850.png" group-title="05 • PLUTO TV",Caras TV
 https://jmp2.uk/plu-6932decb96b4427d18426909.m3u8
-#EXTINF:-1 tvg-id="5f12141b146d760007934ea7" tvg-logo="https://images.pluto.tv/channels/5f12141b146d760007934ea7/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Junior
+
+#EXTINF:-1 tvg-id="5f12141b146d760007934ea7" tvg-logo="https://images.pluto.tv/channels/5f12141b146d760007934ea7/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Junior
 https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8
-#EXTINF:-1 tvg-id="5f1214a637c6fd00079c652f" tvg-logo="https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Kids
+
+#EXTINF:-1 tvg-id="5f1214a637c6fd00079c652f" tvg-logo="https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Kids
 https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8
-#EXTINF:-1 tvg-id="66c8cae7fed35b0008580ec0" tvg-logo="https://images.pluto.tv/channels/66c8cae7fed35b0008580ec0/colorLogoPNG.png" group-title="Pluto TV",Pluto TV Kids Club
+
+#EXTINF:-1 tvg-id="66c8cae7fed35b0008580ec0" tvg-logo="https://images.pluto.tv/channels/66c8cae7fed35b0008580ec0/colorLogoPNG.png" group-title="05 • PLUTO TV",Pluto TV Kids Club
 https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8
-#EXTINF:-1 tvg-id="5f5c216df68f920007888315" tvg-logo="https://images.pluto.tv/channels/5f5c216df68f920007888315/colorLogoPNG.png" group-title="Pluto TV",O Reino Infantil
+
+#EXTINF:-1 tvg-id="5f5c216df68f920007888315" tvg-logo="https://images.pluto.tv/channels/5f5c216df68f920007888315/colorLogoPNG.png" group-title="05 • PLUTO TV",O Reino Infantil
 https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8
-#EXTINF:-1 tvg-id="63da6bcd60bc8f0008a5d364" tvg-logo="https://images.pluto.tv/channels/63da6bcd60bc8f0008a5d364/colorLogoPNG.png" group-title="Pluto TV",Baby Shark TV
+
+#EXTINF:-1 tvg-id="63da6bcd60bc8f0008a5d364" tvg-logo="https://images.pluto.tv/channels/63da6bcd60bc8f0008a5d364/colorLogoPNG.png" group-title="05 • PLUTO TV",Baby Shark TV
 https://jmp2.uk/plu-63da6bcd60bc8f0008a5d364.m3u8
-#EXTINF:-1 tvg-id="645951c0e94c38000802d2cb" tvg-logo="https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png" group-title="Pluto TV",Nickelodeon Toons
+
+#EXTINF:-1 tvg-id="645951c0e94c38000802d2cb" tvg-logo="https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png" group-title="05 • PLUTO TV",Nickelodeon Toons
 https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8
-#EXTINF:-1 tvg-id="6824ce10c5d53e1351ceb8d1" tvg-logo="https://images.pluto.tv/channels/6824ce10c5d53e1351ceb8d1/colorLogoPNG_1792528439389.png" group-title="Pluto TV",Nickelodeon Clássico
+
+#EXTINF:-1 tvg-id="6824ce10c5d53e1351ceb8d1" tvg-logo="https://images.pluto.tv/channels/6824ce10c5d53e1351ceb8d1/colorLogoPNG_1792528439389.png" group-title="05 • PLUTO TV",Nickelodeon Clássico
 https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8
-#EXTINF:-1 tvg-id="6759eeb1bd523200083b4f29" tvg-logo="https://images.pluto.tv/channels/6759eeb1bd523200083b4f29/colorLogoPNG.png" group-title="Pluto TV",Avatar: A lenda de Aang
+
+#EXTINF:-1 tvg-id="6759eeb1bd523200083b4f29" tvg-logo="https://images.pluto.tv/channels/6759eeb1bd523200083b4f29/colorLogoPNG.png" group-title="05 • PLUTO TV",Avatar: A lenda de Aang
 https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8
-#EXTINF:-1 tvg-id="6824ce95f09106f4b18f4114" tvg-logo="https://images.pluto.tv/channels/6824ce95f09106f4b18f4114/colorLogoPNG_1747935179470.png" group-title="Pluto TV",Nick Jr. Club
+
+#EXTINF:-1 tvg-id="6824ce95f09106f4b18f4114" tvg-logo="https://images.pluto.tv/channels/6824ce95f09106f4b18f4114/colorLogoPNG_1747935179470.png" group-title="05 • PLUTO TV",Nick Jr. Club
 https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8
-#EXTINF:-1 tvg-id="60f5fabf0721880007cd50e3" tvg-logo="https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoPNG_1767888207915.png" group-title="Pluto TV",Nickelodeon Teen
+
+#EXTINF:-1 tvg-id="60f5fabf0721880007cd50e3" tvg-logo="https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoPNG_1767888207915.png" group-title="05 • PLUTO TV",Nickelodeon Teen
 https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8
-#EXTINF:-1 tvg-id="620ff46e0a576e0007dc2f89" tvg-logo="https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png" group-title="Pluto TV",Nickelodeon iCarly
+
+#EXTINF:-1 tvg-id="620ff46e0a576e0007dc2f89" tvg-logo="https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png" group-title="05 • PLUTO TV",Nickelodeon iCarly
 https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8
 
-#############################################
-# BEACHCAMS PORTUGAL (Meo Beachcam)
-#############################################
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Almograve
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Almograve
 https://video-auth1.iol.pt/beachcam/bcalmograve/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Altura
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Altura
 https://video-auth1.iol.pt/beachcam/bcalagoa/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Alvor
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Alvor
 https://video-auth1.iol.pt/beachcam/alvor/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Alvor Nascente
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Alvor Nascente
 https://video-auth1.iol.pt/beachcam/bcalvornascente/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Apúlia
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Apúlia
 https://video-auth1.iol.pt/beachcam/bcapulia/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Areia Branca
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Areia Branca
 https://video-auth1.iol.pt/beachcam/bcareiabranca/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Armação de Pêra
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Armação de Pêra
 https://video-auth1.iol.pt/beachcam/armacaodepera/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Arrifana
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Arrifana
 https://video-auth1.iol.pt/beachcam/arrifana/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Aterro
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Aterro
 https://video-auth1.iol.pt/beachcam/bcfarolleca/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Açores - Ribeira Grande
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Açores - Ribeira Grande
 https://video-auth1.iol.pt/beachcam/bcribeiragrande/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Barra
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Barra
 https://video-auth1.iol.pt/beachcam/bcfarolbarra/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Baía
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Baía
 https://video-auth1.iol.pt/beachcam/bcarcanjopraia/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Baía de Cascais
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Baía de Cascais
 https://video-auth1.iol.pt/beachcam/praiadospescadores/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Bico Estática
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Bico Estática
 https://video-auth1.iol.pt/beachcam/bcsaopedrofixa/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Buarcos
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Buarcos
 https://video-auth1.iol.pt/beachcam/bcfigueiradois/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",CDS NORTE
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",CDS NORTE
 https://video-auth1.iol.pt/beachcam/costacaparicacds/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",CDS SUL
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",CDS SUL
 https://video-auth1.iol.pt/beachcam/costacaparicabernard/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Cabedelo
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Cabedelo
 https://video-auth1.iol.pt/beachcam/bccabedeloviana/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Calhau
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Calhau
 https://video-auth1.iol.pt/beachcam/carcavelos2/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Carcavelos
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Carcavelos
 https://video-auth1.iol.pt/beachcam/carcavelos/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Carvalhal
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Carvalhal
 https://video-auth1.iol.pt/beachcam/bccarvalhalodemira/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Castro Marim
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Castro Marim
 https://video-auth1.iol.pt/beachcam/bcpraiaverde/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Caxinas
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Caxinas
 https://video-auth1.iol.pt/beachcam/bccaxinas/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Consolação
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Consolação
 https://video-auth1.iol.pt/beachcam/bcconsolacao/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Cordoama
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Cordoama
 https://video-auth1.iol.pt/beachcam/cordoama/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Cova do Vapor
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Cova do Vapor
 https://video-auth1.iol.pt/beachcam/bccostasaojoao/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Dornes
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Dornes
 https://video-auth1.iol.pt/beachcam/bcdornes/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Esmoriz
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Esmoriz
 https://video-auth1.iol.pt/beachcam/esmoriz/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Esposende
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Esposende
 https://video-auth1.iol.pt/beachcam/bcesposende/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Este
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Este
 https://video-auth1.iol.pt/beachcam/bcloule3/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Estática
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Estática
 https://video-auth1.iol.pt/beachcam/bclagidefixa/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Forte S. Miguel Arcanjo
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Forte S. Miguel Arcanjo
 https://video-auth1.iol.pt/beachcam/bcarcanjo3/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Forte S. Miguel Arcanjo Panorâmica
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Forte S. Miguel Arcanjo Panorâmica
 https://video-auth1.iol.pt/beachcam/bcarcanjo2/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Forte S. Miguel Arcanjo Panorâmica Norte
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Forte S. Miguel Arcanjo Panorâmica Norte
 https://video-auth1.iol.pt/beachcam/bcarcanjo1/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Foz Do Rio Cávado
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Foz Do Rio Cávado
 https://video-auth1.iol.pt/beachcam/bcfarolesposende/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="Beachcams Portugal",Foz do Arelho
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Meo-Beachcam.png" group-title="06 • WEBCAMS PORTUGAL",Foz do Arelho
 https://video-auth1.iol.pt/beachcam/bcfozdoarelho/playlist.m3u8?checkedby
 
-#############################################
-# OUTROS PAÍSES / INTERNACIONAL
-#############################################
-#EXTINF:-1 group-title="Bélgica",RTL TVI
-http://31.43.191.125:8080/restream/restream/158367
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/EXYUNEW/SPORT_TV_2.png" group-title="Ex-Yu",Exyu: Sport TV 2
-http://31.43.191.125:8080/restream/restream/144558
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/EXYUNEW/SPORT_TV_3.png" group-title="Ex-Yu",Exyu: Sport TV 3
-http://31.43.191.125:8080/restream/restream/144559
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/SRB/TVI_TV_ISTOK.png" group-title="Sérvia",Srb: TVI TV Istok
-http://31.43.191.125:8080/restream/restream/144725
-#EXTINF:-1 group-title="África",Af: RTP Africa
-http://31.43.191.125:8080/restream/restream/157856
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/arab/ktvsport.png" group-title="Árabe",KTV Sport TV
-http://31.43.191.125:8080/restream/restream/6813
-#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/arab/libyasport.png" group-title="Árabe",Libya Sport TV
-http://31.43.191.125:8080/restream/restream/6880
-#EXTINF:-1 group-title="Eslovénia",SLO: Sport TV 1
-http://31.43.191.125:8080/restream/restream/25092
-#EXTINF:-1 tvg-logo="https://logo.m3uassets.com/24h.png" group-title="Internacional",24h
+#EXTINF:-1 tvg-logo="https://logo.m3uassets.com/24h.png" group-title="07 • INTERNACIONAL",24h
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15621&checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://github.com/iprtl/p1/raw/master/logo/51radiotv.webp" group-title="Internacional",51 Radio Tv
+
+#EXTINF:-1 tvg-logo="https://github.com/iprtl/p1/raw/master/logo/51radiotv.webp" group-title="07 • INTERNACIONAL",51 Radio Tv
 http://wms.shared.streamshow.it/canale51/canale51/playlist.m3u8?profile=inspirationLinks.m3u8&checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://i.imgur.com/y4kNV3Q.png" group-title="Internacional",70-80.it
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/y4kNV3Q.png" group-title="07 • INTERNACIONAL",70-80.it
 https://585b674743bbb.streamlock.net/9050/9050/chunklist_w1235375219.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://imgur.com/xZA1lJh.png" group-title="Internacional",Adoro Cinema
+
+#EXTINF:-1 tvg-logo="https://imgur.com/xZA1lJh.png" group-title="07 • INTERNACIONAL",Adoro Cinema
 https://1e876365f9bb431e8eb8e87808b6f245.mediatailor.us-east-1.amazonaws.com/v1/master/28cabd810dcffe6911c4fb534c3616fcb64e6894/Adoro_Cinema/index.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/AlJazeera.webp" group-title="Internacional",Al Jazeera
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/AlJazeera.webp" group-title="07 • INTERNACIONAL",Al Jazeera
 https://live-hls-web-aje-fa.getaj.net/AJE/01.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://logo.m3uassets.com/canale8.png" group-title="Internacional",Canale 8
+
+#EXTINF:-1 tvg-logo="https://logo.m3uassets.com/canale8.png" group-title="07 • INTERNACIONAL",Canale 8
 https://canale8.zappr.stream/live/main-204747824658.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/celebrityscene.png" group-title="Internacional",Celebrity Scene TV (720p)
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/celebrityscene.png" group-title="07 • INTERNACIONAL",Celebrity Scene TV (720p)
 https://rpn.bozztv.com/gusa/gusa-celebrityscene/index.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD19000097D_20241022T051548SQUARE.png" group-title="Internacional",CNN Fast
+
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD19000097D_20241022T051548SQUARE.png" group-title="07 • INTERNACIONAL",CNN Fast
 https://amg01448-samsungin-cnnnow-samsungin-4npqg.amagi.tv/playlist/amg01448-samsungin-cnnnow-samsungin/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/V2/Estrella_News_white.png" group-title="Internacional",Estrella News
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/G/01/digital/video/Linear_Clean_Slate/V2/Estrella_News_white.png" group-title="07 • INTERNACIONAL",Estrella News
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellanews-estrellamedia/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/VrF_zxymbLCTzg==/030f186b-cf60-4481-b37a-2d17d42366fa/CHgQeDoFMS4xLjVAAQ==" group-title="Internacional",FOX 5 Washington DC (1080p)
+
+#EXTINF:-1 tvg-logo="https://canvas-lb.tubitv.com/opts/VrF_zxymbLCTzg==/030f186b-cf60-4481-b37a-2d17d42366fa/CHgQeDoFMS4xLjVAAQ==" group-title="07 • INTERNACIONAL",FOX 5 Washington DC (1080p)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-fox5dcwttg-vizious/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:-1 tvg-id="Cara-de-Barro" tvg-logo="https://br.web.img2.acsta.net/c_310_420/img/fd/5e/fd5e5ae279ca29e388c1b9138d8667bf.png" group-title="08 • VOD FILMES",Cara-de-Barro
+https://edge1-frankfurt-sprintcdn.owphbf24.com/hls2/03/12246/2btg1mx790y6_x/index-v1-a1.m3u8?t=XzLUYrS7W61e7FTjcF6cQjDAOXJR4pBFlfvzS3D46uU&s=1796472344&e=10800&f=61232037&srv=1065&asn=&sp=5500&p=0
+
+#EXTINF:-1 tvg-id="Hope-O-Primeiro-Impacto" tvg-logo="https://br.web.img2.acsta.net/c_310_420/img/16/c9/16c96d29eb2b1dac932f18ecdfa693a8.jpg" group-title="08 • VOD FILMES",Hope: O Primeiro Impacto
+https://edge2-waw-sprintcdn.r66nv9ed.com/hls2/08/11810/5uf9nktb7l0c_x/index-v1-a1.m3u8?t=BPA55a8LdFBf9f9XwovAEw20cMnyJy522Zop62vwrqA&s=1796472371&e=10800&f=59053607&srv=1055&asn=&sp=5500&p=0
+
+#EXTINF:-1 tvg-id="Superman-O-Retorno" tvg-logo="https://br.web.img3.acsta.net/c_310_420/medias/nmedia/18/87/21/51/19873189.jpg" group-title="08 • VOD FILMES",Superman: O Retorno
+https://edge1-vienna-sprintcdn.owphbf24.com/hls2/03/12232/ldvak9qbi9l9_x/index-v1-a1.m3u8?t=eKxiNytL4_PLegHNYJ4pjyH-5z-yYWef4e9xu__Wb9k&s=1796472394&e=10800&f=61160249&srv=1065&asn=&sp=5500&p=0
+
+#EXTINF:-1 tvg-id="Megalopolis" tvg-logo="https://static.mostra.org/_img/_filmes/115652.jpg" group-title="08 • VOD FILMES",Megalópolis
+https://edge1-vienna-sprintcdn.owphbf24.com/hls2/05/12315/7p50gsr8m2yo_x/index-v1-a1.m3u8?t=ASpauZGjuRChH5RTY6Vo_QZMyzOwUte0dHhkZdBqTMQ&s=1796472421&e=10800&f=61578501&srv=1070&asn=&sp=5500&p=0
+
+#EXTINF:-1 tvg-id="Osiris" tvg-logo="https://br.web.img2.acsta.net/c_310_420/img/57/d3/57d359c51c0292e5ff7f90a0cc745b5c.jpg" group-title="08 • VOD FILMES",Osíris
+https://edge1-madrid-sprintcdn.r66nv9ed.com/hls2/07/12623/4e3e0x3lbwpz_x/index-v1-a1.m3u8?t=qrhluf2eWq0FG3tAMQ2CALr4RjyTffMbnzDgkztTGLc&s=1796472484&e=10800&f=63289291&srv=1070&asn=&sp=5500&p=0
+
+#EXTINF:-1 tvg-id="Homem-Aranha-Um-Novo-Dia" tvg-logo="https://spidermanbrandnewday.movie/assets/images/ipadbannerportrait.jpg" group-title="08 • VOD FILMES",Homem-Aranha: Um Novo Dia
+https://edge1-moscow-sprintcdn.owphbf24.com/hls2/03/12661/078b2ijbwkry_x/index-v1-a1.m3u8?t=gA8PT6GtK9o7AiOE4iO7OZgpMMqER230hB_ov3EgjTI&s=1796472516&e=10800&f=63309486&srv=1070&asn=&sp=5500&p=0
+
+#EXTINF:-1 group-title="09 • BÉLGICA",RTL TVI
+http://31.43.191.125:8080/restream/restream/158367
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/EXYUNEW/SPORT_TV_2.png" group-title="10 • EX-YU",Exyu: Sport TV 2
+http://31.43.191.125:8080/restream/restream/144558
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/EXYUNEW/SPORT_TV_3.png" group-title="10 • EX-YU",Exyu: Sport TV 3
+http://31.43.191.125:8080/restream/restream/144559
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/SRB/TVI_TV_ISTOK.png" group-title="11 • SÉRVIA",Srb: TVI TV Istok
+http://31.43.191.125:8080/restream/restream/144725
+
+#EXTINF:-1 group-title="12 • ÁFRICA",Af: RTP Africa
+http://31.43.191.125:8080/restream/restream/157856
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/arab/ktvsport.png" group-title="13 • CANAIS ÁRABES",KTV Sport TV
+http://31.43.191.125:8080/restream/restream/6813
+
+#EXTINF:-1 tvg-logo="https://docdog.top/logo/countries/arab/libyasport.png" group-title="13 • CANAIS ÁRABES",Libya Sport TV
+http://31.43.191.125:8080/restream/restream/6880
+
+#EXTINF:-1 group-title="14 • ESLOVÉNIA",SLO: Sport TV 1
+http://31.43.191.125:8080/restream/restream/25092
