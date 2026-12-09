@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://www.imdb.com/pt/title/tt6006538/" group-title="Filmes",Jacinta - O Filme
+https://letter-pushed-sara-admission.trycloudflare.com/stream/Filmes/60b0bf880cf2b26552e65a7f-L-1000k.mp4_chunk.mp4
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOTYwODJiNTctZDMwMy00NzZmLWEwMjQtY2Q3NWNiYWNlNjlkXkEyXkFqcGc@._V1_.jpg" group-title="Filmes",Você Não Estará Só!
 https://letter-pushed-sara-admission.trycloudflare.com/stream/Filmes/Voc%C3%AA%20N%C3%A3o%20Estar%C3%A1%20S%C3%B3!.mp4
 #EXTINF:-1 tvg-logo="https://i.imgur.com/FvlcU3z.png" group-title="01 • PORTUGAL",ADtv
